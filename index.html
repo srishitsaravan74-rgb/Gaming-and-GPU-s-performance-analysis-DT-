@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DualSense Portal | Authentication & 3D Sequence</title>
+  <link rel="stylesheet" href="style.css?v=5.1">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-glow"></div>
+      <div class="loader-spinner"></div>
+      <div class="loader-info">
+        <span class="loader-title">Loading Sequence</span>
+        <span id="loader-percent" class="loader-percent">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Canvas Viewport Container (Background 3D Animation) -->
+  <div class="canvas-viewport">
+    <canvas id="frame-canvas"></canvas>
+  </div>
+
+  <!-- Authentication UI Floating Overlay Layer -->
+  <div class="auth-overlay">
+    <!-- Copyright & Creators Badge (Top Left) -->
+    <div class="auth-copyright-badge" id="auth-copyright-badge">
+      <div class="copyright-header">
+        <span class="copyright-icon">©</span>
+        <span class="copyright-title">Copyright &amp; Creators</span>
+      </div>
+      <div class="copyright-names">
+        <span class="creator-name">RISHI ARAVINDH L</span>
+        <span class="creator-dot">•</span>
+        <span class="creator-name">RISHIT SARAVAN S</span>
+        <span class="creator-dot">•</span>
+        <span class="creator-name">ROHITH A</span>
+        <span class="creator-dot">•</span>
+        <span class="creator-name">SRIHARI B</span>
+      </div>
+    </div>
+
+    <!-- Quick Toggle UI Button -->
+    <button id="toggle-card-btn" class="toggle-card-btn" title="Toggle card visibility">Hide Card</button>
+
+    <!-- Glassmorphic Auth Card -->
+    <div id="auth-card" class="auth-card">
+      <div class="auth-card-glow"></div>
+
+      <!-- Auth Form (Sign In / Sign Up) -->
+      <div id="auth-form-wrapper">
+        <div class="auth-header">
+          <div class="brand-badge">Gaming universe</div>
+          <h1 id="auth-title" class="auth-title">Welcome Back</h1>
+          <p id="auth-subtitle" class="auth-subtitle">Sign in to sync your profile & gear</p>
+        </div>
+
+        <!-- Mode Tabs -->
+        <div class="auth-tabs">
+          <button id="tab-signin" class="tab-btn active" type="button">Sign In</button>
+          <button id="tab-signup" class="tab-btn" type="button">Sign Up</button>
+        </div>
+
+        <!-- Google OAuth Button -->
+        <button id="google-btn" class="google-btn" type="button" aria-label="Continue with Google">
+          <svg class="google-icon" viewBox="0 0 24 24">
+            <path fill="#4285F4"
+              d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.65v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.14z" />
+            <path fill="#34A853"
+              d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.34 24 12 24z" />
+            <path fill="#FBBC05"
+              d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+            <path fill="#EA4335"
+              d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.34 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+          </svg>
+          <span id="google-btn-text">Sign In with Google</span>
+        </button>
+
+        <div class="divider">
+          <span id="divider-text">or sign in with email</span>
+        </div>
+
+        <form id="auth-form" class="auth-fields">
+          <div id="name-group" class="input-group" style="display: none;">
+            <label for="name">Display Name</label>
+            <input type="text" id="name" placeholder="Alex Rivers" autocomplete="name" />
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="alex@playstation.com" required autocomplete="email" />
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <label for="password">Password</label>
+              <button id="forgot-password-btn" class="forgot-link-btn" type="button">Forgot password?</button>
+            </div>
+            <div class="password-input-wrap">
+              <input type="password" id="password" placeholder="••••••••" required autocomplete="current-password" />
+              <button id="toggle-password-visibility-btn" class="pwd-toggle-btn" type="button" aria-label="Toggle password visibility" title="Show/hide password">
+                <svg id="eye-open-icon" class="eye-icon" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zm0 12.5c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                </svg>
+                <svg id="eye-closed-icon" class="eye-icon" viewBox="0 0 24 24" style="display: none;">
+                  <path fill="currentColor" d="M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.44-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7zM2 4.27l2.28 2.28.46.46C3.08 8.3 1.78 10.02 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2zm4.31-.78l3.15 3.15.02-.16c0-1.66-1.34-3-3-3l-.17.01z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="auth-message" class="auth-message" style="display: none;"></div>
+
+          <button id="submit-btn" class="submit-btn" type="submit">Sign In</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Landing Page (Displayed upon successful authentication) -->
+  <div id="landing-page" class="landing-page" style="display: none;">
+    <!-- Left Navigation Dock / Sidebar -->
+    <aside id="sidebar-dock" class="sidebar-dock" aria-label="Main Navigation">
+      <div class="sidebar-top">
+        <button id="nav-brand-btn" class="nav-item brand-item" title="Gaming Universe Home">
+          <div class="brand-orb">
+            <svg viewBox="0 0 24 24" class="nav-icon brand-svg">
+              <path fill="currentColor"
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z" />
+            </svg>
+          </div>
+          <span class="nav-tooltip">Gaming Universe</span>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <!-- Games Icon Button (Required: Left side of page) -->
+        <button id="nav-games-btn" class="nav-item active" title="AAA Games Library">
+          <svg viewBox="0 0 24 24" class="nav-icon">
+            <path fill="currentColor"
+              d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H9v2H7v-2H5v-2h2V9h2v2h2v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm3-3c-.83 0-1.5-.67-1.5-1.5S17.67 9 18.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+          </svg>
+          <span class="nav-indicator"></span>
+          <span class="nav-tooltip">Games Vault (200 AAA)</span>
+        </button>
+
+        <!-- Data Analytics Icon Button -->
+        <button id="nav-analytics-btn" class="nav-item" title="Data Analytics & Charts">
+          <svg viewBox="0 0 24 24" class="nav-icon">
+            <path fill="currentColor"
+              d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" />
+          </svg>
+          <span class="nav-tooltip">Data Analytics</span>
+        </button>
+
+        <!-- NVIDIA GPUs & NVML Telemetry Icon Button (Added after Analytics icon) -->
+        <button id="nav-gpus-btn" class="nav-item" title="NVIDIA GPUs & NVML Specs">
+          <svg viewBox="0 0 24 24" class="nav-icon">
+            <path fill="currentColor"
+              d="M3 5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H5c-1.1 0-2-.9-2-2V5zm3 1a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1H6zm2 3h8v6H8V9zm2 2v2h4v-2h-4zm-8 1h1v2H2v-2zm0-4h1v2H2V8zm0 8h1v2H2v-2zm20-8h-1v2h1V8zm0 4h-1v2h1v-2zm0 4h-1v2h1v-2z" />
+          </svg>
+          <span class="nav-tooltip">NVIDIA GPUs (NVML)</span>
+        </button>
+
+        <!-- NVIDIA DLSS 5 Icon Button (Added after GPUs icon) -->
+        <button id="nav-dlss5-btn" class="nav-item" title="NVIDIA DLSS 5 (Neural Graphics)">
+          <svg viewBox="0 0 24 24" class="nav-icon">
+            <path fill="currentColor"
+              d="M12 2L4 6v12l8 4 8-4V6l-8-4zm0 2.2l6 3v9.6l-6 3-6-3V7.2l6-3zm0 3.8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" />
+          </svg>
+          <span class="nav-tooltip">NVIDIA DLSS 5</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <!-- User Profile Avatar Button -->
+        <button id="nav-profile-btn" class="nav-item profile-nav-item" title="My Player Profile">
+          <div class="avatar-thumbnail-wrap">
+            <img id="nav-user-avatar" src="" alt="User" class="nav-avatar-img" />
+            <span class="status-online-dot"></span>
+          </div>
+          <span class="nav-tooltip" id="nav-user-tooltip">Player Profile</span>
+        </button>
+
+        <!-- Logout Button -->
+        <button id="nav-logout-btn" class="nav-item logout-nav-item" title="Sign Out">
+          <svg viewBox="0 0 24 24" class="nav-icon logout-svg">
+            <path fill="currentColor"
+              d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z" />
+          </svg>
+          <span class="nav-tooltip">Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="landing-main" class="landing-main">
+      <!-- VIEW 1: Games Library View (Active by default or when Games icon is clicked) -->
+      <section id="games-view" class="landing-section games-section">
+        <!-- Top Sticky Header Bar with Search & Filters -->
+        <header id="games-header-bar" class="games-header-bar">
+          <div class="header-top-row">
+
+            <!-- Top Search Bar (Required: with search bar in top) -->
+            <div class="search-bar-wrapper">
+              <div class="search-input-group">
+                <svg viewBox="0 0 24 24" class="search-icon">
+                  <path fill="currentColor"
+                    d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                </svg>
+                <input type="text" id="games-search-input" class="games-search-input"
+                  placeholder="Search 200 AAA games by title, genre, year (e.g. Elden Ring, 2024)..." autocomplete="off"
+                  spellcheck="false" />
+                <button id="search-clear-btn" class="search-clear-btn" title="Clear search"
+                  style="display: none;">✕</button>
+              </div>
+            </div>
+
+            <!-- Header Action Controls -->
+            <div class="header-actions">
+              <div class="sort-select-wrap">
+                <label for="games-sort-select" class="sort-label">Sort:</label>
+                <select id="games-sort-select" class="games-sort-select">
+                  <option value="rating-desc">★ Highest Rated</option>
+                  <option value="players-desc">🔥 Most Active Players</option>
+                  <option value="peak-desc">👥 Highest Peak Players</option>
+                  <option value="year-desc">📅 Release Year (Newest)</option>
+                  <option value="title-asc">🔤 Title (A - Z)</option>
+                </select>
+              </div>
+              <div id="firestore-status-badge" class="firestore-pill status-success" title="Cloud Firestore live status">
+                <span class="firestore-dot"></span>
+                <span id="firestore-status-text">Cloud Firestore Synced</span>
+              </div>
+              <div id="games-count-badge" class="games-count-chip">200 AAA Games</div>
+              <button id="sync-firestore-btn" class="action-btn sync-btn" title="Sync / Upload 200 Games to Firestore">
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path fill="currentColor"
+                    d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z" />
+                </svg>
+                <span>Sync Firestore</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Genre Filter Pills -->
+          <div class="filter-pills-row" id="filter-pills-container">
+            <button class="genre-pill active" data-genre="all">All (200)</button>
+            <button class="genre-pill" data-genre="Action RPG">Action RPG</button>
+            <button class="genre-pill" data-genre="Action-Adventure">Action-Adventure</button>
+            <button class="genre-pill" data-genre="FPS">FPS / Shooter</button>
+            <button class="genre-pill" data-genre="Open World">Open World</button>
+            <button class="genre-pill" data-genre="Fighting">Fighting</button>
+            <button class="genre-pill" data-genre="Racing">Racing / Sports</button>
+            <button class="genre-pill" data-genre="Survival Horror">Survival Horror</button>
+            <button class="genre-pill" data-genre="Battle Royale">Battle Royale</button>
+          </div>
+        </header>
+
+        <!-- Dynamic Games Grid (populated from Firestore games collection) -->
+        <div id="games-grid" class="games-grid">
+          <!-- Game cards will be injected dynamically here -->
+        </div>
+
+        <!-- No Results Fallback State -->
+        <div id="no-games-state" class="empty-state" style="display: none;">
+          <div class="empty-icon">🎮</div>
+          <h3>No matching AAA games found</h3>
+          <p id="no-games-msg">Try searching for a different game title, genre, or release year.</p>
+          <button id="reset-search-btn" class="reset-btn">Reset Search Filter</button>
+        </div>
+      </section>
+
+      <!-- VIEW 2: Data Analytics & Intelligence Dashboard (After 200 games list) -->
+      <section id="analytics-section" class="landing-section analytics-section">
+        <!-- Section Header -->
+        <div class="analytics-header">
+          <div class="analytics-header-left">
+            <div class="analytics-badge">
+              <span class="badge-dot"></span>
+              <span>Vault Intelligence • 200 AAA Titles</span>
+            </div>
+            <h2 class="analytics-heading">Data Analytics & Market Intelligence</h2>
+            <p class="analytics-subtitle">
+              Comprehensive empirical analysis computed across the complete 200 AAA games dataset, measuring global player concurrency, critic score distributions, genre market share, and release velocity.
+            </p>
+          </div>
+          <div class="analytics-header-actions">
+            <button id="analytics-export-csv-btn" class="action-btn" title="Download Full 200 Games Dataset as CSV">
+              <svg viewBox="0 0 24 24" class="btn-icon">
+                <path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+              </svg>
+              <span>Export CSV</span>
+            </button>
+            <button id="analytics-refresh-btn" class="action-btn" title="Recalculate Analytics Telemetry">
+              <svg viewBox="0 0 24 24" class="btn-icon">
+                <path fill="currentColor" d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+              </svg>
+              <span>Refresh Metrics</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- KPI Metric Cards Grid -->
+        <div class="analytics-kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Active Concurrent Players</span>
+              <span class="kpi-chip positive">Live Synced</span>
+            </div>
+            <div class="kpi-value" id="kpi-active-players">14.8M+</div>
+            <div class="kpi-sub">Across 200 active servers worldwide</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">All-Time Peak Record</span>
+              <span class="kpi-chip neutral">Historical Load</span>
+            </div>
+            <div class="kpi-value" id="kpi-peak-players">42.6M+</div>
+            <div class="kpi-sub">Combined platform capacity</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Mean Metacritic Score</span>
+              <span class="kpi-chip gold">★ Quality Benchmark</span>
+            </div>
+            <div class="kpi-value" id="kpi-avg-rating">8.52 / 10</div>
+            <div class="kpi-sub">71% rated 8.5 or higher</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Ecosystem Coverage</span>
+              <span class="kpi-chip purple">Diversity</span>
+            </div>
+            <div class="kpi-value" id="kpi-genre-count">18 Genres</div>
+            <div class="kpi-sub">Action RPG leads with 30% share</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Timeline Horizon</span>
+              <span class="kpi-chip blue-chip">2003 - 2025</span>
+            </div>
+            <div class="kpi-value" id="kpi-year-span">22 Years</div>
+            <div class="kpi-sub">Golden age to next-gen releases</div>
+          </div>
+        </div>
+
+        <!-- Analytics Charts Grid -->
+        <div class="analytics-charts-grid">
+          <!-- Chart 1: Genre Market Share Doughnut -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Genre Ecosystem Market Share</h3>
+                <span class="chart-desc">Distribution of 200 titles across primary gaming genres</span>
+              </div>
+              <span class="chart-badge">Volume</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-genre-distribution"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 2: Release Timeline & Rating Evolution -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Release Timeline & Quality Evolution</h3>
+                <span class="chart-desc">Annual release volume (bars) vs average critic rating (line)</span>
+              </div>
+              <span class="chart-badge">Historical Trend</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-timeline-evolution"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 3: Active vs Peak Traffic by Genre -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Player Concurrency: Active vs Peak</h3>
+                <span class="chart-desc">Side-by-side player load comparison across leading genres</span>
+              </div>
+              <span class="chart-badge">Traffic Load</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-active-vs-peak"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 4: Critic Rating Score Bell Curve -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Score Tier Distribution (Bell Curve)</h3>
+                <span class="chart-desc">Catalog segmentation by critical reception tiers</span>
+              </div>
+              <span class="chart-badge">Quality Bands</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-rating-tiers"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 5: Top 10 Most Played Titans -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Top 10 Global Player Titans</h3>
+                <span class="chart-desc">Ranked by verified live active concurrent player count</span>
+              </div>
+              <span class="chart-badge">Leaderboard</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-top-active-games"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 6: Strategic Radar -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <div class="chart-title-wrap">
+                <h3 class="chart-title">Genre Multi-Vector Strategic Radar</h3>
+                <span class="chart-desc">Comparative index across Volume, Rating, Active, Peak & Longevity</span>
+              </div>
+              <span class="chart-badge">Radar Index</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="chart-strategic-radar"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Data Tables Section -->
+        <div class="analytics-tables-container">
+          <!-- Table 1: Genre Strategic Matrix Table -->
+          <div class="table-card">
+            <div class="table-card-header">
+              <div>
+                <h3 class="table-card-title">Genre Intelligence Matrix</h3>
+                <p class="table-card-sub">Aggregated performance, engagement ratios, and flagship benchmark titles per genre</p>
+              </div>
+              <span class="table-badge">Ecosystem Summary</span>
+            </div>
+            <div class="table-responsive">
+              <table class="analytics-table" id="genre-matrix-table">
+                <thead>
+                  <tr>
+                    <th>Genre Ecosystem</th>
+                    <th>Catalog Count</th>
+                    <th>Share %</th>
+                    <th>Avg Rating</th>
+                    <th>Active Players</th>
+                    <th>Peak Concurrent</th>
+                    <th>Flagship Benchmark</th>
+                    <th>Engagement Ratio</th>
+                  </tr>
+                </thead>
+                <tbody id="genre-matrix-tbody">
+                  <!-- Injected via JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Table 2: Top 25 Elite Power Rankings Table -->
+          <div class="table-card">
+            <div class="table-card-header">
+              <div>
+                <h3 class="table-card-title">Top 25 Elite Power Rankings</h3>
+                <p class="table-card-sub">Multi-metric indexed power rankings with interactive filtering, sorting, and player volume telemetry</p>
+              </div>
+              <div class="table-controls">
+                <input type="text" id="power-rankings-search" class="table-search-input" placeholder="Filter rankings..." />
+                <select id="power-rankings-sort" class="table-sort-select">
+                  <option value="rating-desc">Sort: Critic Score (Highest)</option>
+                  <option value="active-desc">Sort: Active Players (Highest)</option>
+                  <option value="peak-desc">Sort: Peak Players (Highest)</option>
+                  <option value="year-desc">Sort: Release Year (Newest)</option>
+                  <option value="title-asc">Sort: Title (A-Z)</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="analytics-table" id="power-rankings-table">
+                <thead>
+                  <tr>
+                    <th style="width: 60px; text-align: center;">Rank</th>
+                    <th>Game Title</th>
+                    <th>Genre</th>
+                    <th>Year</th>
+                    <th>Critic Rating</th>
+                    <th>Active Concurrency</th>
+                    <th>Peak Record</th>
+                    <th>Classification</th>
+                  </tr>
+                </thead>
+                <tbody id="power-rankings-tbody">
+                  <!-- Injected via JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: NVIDIA GPUs & NVML Architecture Hub (Added after games list and analytics chart) -->
+      <section id="gpus-section" class="landing-section gpus-section">
+        <!-- Sticky Header Bar for GPUs -->
+        <header id="gpus-header-bar" class="games-header-bar gpus-header-bar">
+          <div class="header-top-row">
+            <!-- Search Bar -->
+            <div class="search-bar-wrapper">
+              <div class="search-input-group">
+                <svg viewBox="0 0 24 24" class="search-icon">
+                  <path fill="currentColor"
+                    d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                </svg>
+                <input type="text" id="gpus-search-input" class="games-search-input"
+                  placeholder="Search NVIDIA GPUs by model, architecture, VRAM (e.g. RTX 4090, Blackwell, 24GB)..."
+                  autocomplete="off" spellcheck="false" />
+                <button id="gpus-search-clear-btn" class="search-clear-btn" title="Clear search" style="display: none;">✕</button>
+              </div>
+            </div>
+
+            <!-- Header Action Controls -->
+            <div class="header-actions">
+              <div class="sort-select-wrap">
+                <label for="gpus-sort-select" class="sort-label">Sort:</label>
+                <select id="gpus-sort-select" class="games-sort-select">
+                  <option value="cuda-desc">⚡ Most CUDA Cores</option>
+                  <option value="vram-desc">💾 Most VRAM (GB)</option>
+                  <option value="bandwidth-desc">🚀 Fastest Memory Bandwidth</option>
+                  <option value="year-desc">📅 Architecture (Newest)</option>
+                  <option value="tdp-desc">🔥 TDP Power Limit</option>
+                  <option value="name-asc">🔤 Model Name (A - Z)</option>
+                </select>
+              </div>
+
+              <!-- Live NVML Telemetry Status Pill -->
+              <div id="nvml-status-badge" class="firestore-pill status-success" title="NVML C-API & Telemetry Service">
+                <span class="firestore-dot"></span>
+                <span id="nvml-status-text">NVML API: 617.14 (CUDA 13.4)</span>
+              </div>
+
+              <div id="gpus-count-badge" class="games-count-chip">16 NVIDIA GPUs</div>
+
+              <button id="nvml-refresh-btn" class="action-btn" title="Poll Live NVML Hardware Telemetry">
+                <svg viewBox="0 0 24 24" class="btn-icon">
+                  <path fill="currentColor" d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
+                </svg>
+                <span>Poll NVML</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Architecture & Series Filter Pills -->
+          <div class="filter-pills-row" id="gpu-filter-pills-container">
+            <button class="genre-pill active" data-series="all">All NVIDIA GPUs</button>
+            <button class="genre-pill" data-series="GeForce RTX 50 Series">RTX 50 Series (Blackwell)</button>
+            <button class="genre-pill" data-series="GeForce RTX 40 Series">RTX 40 Series (Ada Lovelace)</button>
+            <button class="genre-pill" data-series="GeForce RTX 30 Series">RTX 30 Series (Ampere)</button>
+            <button class="genre-pill" data-series="Data Center & AI">Data Center & AI (H100/A100)</button>
+            <button class="genre-pill" data-series="Workstation & Enterprise">Pro Workstation (RTX Ada)</button>
+            <button class="genre-pill" data-series="GeForce RTX 20 Series">RTX 20 / GTX 10 Legacy</button>
+          </div>
+        </header>
+
+        <!-- Live Host NVML Telemetry Dashboard Banner -->
+        <div class="nvml-live-banner" id="nvml-live-banner">
+          <div class="nvml-live-header">
+            <div class="nvml-live-title-box">
+              <span class="live-pulse-dot"></span>
+              <span class="nvml-live-tag">LIVE NVML SYSTEM NODE</span>
+              <h3 class="nvml-host-name" id="nvml-host-name">NVIDIA GeForce RTX 3050 Laptop GPU</h3>
+            </div>
+            <div class="nvml-live-meta">
+              <span class="nvml-chip">Driver <strong id="nvml-driver-val">617.14</strong></span>
+              <span class="nvml-chip">CUDA <strong id="nvml-cuda-val">13.4</strong></span>
+              <span class="nvml-chip">Compute <strong id="nvml-cc-val">8.9</strong></span>
+              <span class="nvml-chip">PCIe <strong id="nvml-bus-val">0000:01:00.0</strong></span>
+            </div>
+          </div>
+          <div class="nvml-metrics-strip">
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">GPU Core Temp</span>
+              <span class="nvml-metric-val text-emerald" id="nvml-temp-val">44°C</span>
+              <span class="nvml-metric-sub">Optimal thermal margin</span>
+            </div>
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">GPU Core Clock</span>
+              <span class="nvml-metric-val text-blue" id="nvml-core-clk-val">2,055 MHz</span>
+              <span class="nvml-metric-sub">P-State: <strong id="nvml-pstate-val">P0</strong></span>
+            </div>
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">Memory Clock</span>
+              <span class="nvml-metric-val text-purple" id="nvml-mem-clk-val">8,001 MHz</span>
+              <span class="nvml-metric-sub">12 Gbps effective</span>
+            </div>
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">VRAM Allocation</span>
+              <span class="nvml-metric-val" id="nvml-vram-usage-val">202 / 4,094 MB</span>
+              <div class="nvml-bar-track"><div class="nvml-bar-fill" id="nvml-vram-fill" style="width: 5%;"></div></div>
+            </div>
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">GPU Utilization</span>
+              <span class="nvml-metric-val" id="nvml-load-val">0%</span>
+              <div class="nvml-bar-track"><div class="nvml-bar-fill" id="nvml-load-fill" style="width: 0%;"></div></div>
+            </div>
+            <div class="nvml-metric-item">
+              <span class="nvml-metric-lbl">Active Power Draw</span>
+              <span class="nvml-metric-val text-emerald" id="nvml-pwr-val">35.0W</span>
+              <span class="nvml-metric-sub">Dynamic Boost limit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic GPUs Grid (populated from NVML API / gpus.json) -->
+        <div id="gpus-grid" class="games-grid gpus-grid">
+          <!-- GPU cards will be injected dynamically here -->
+        </div>
+
+        <!-- No Results Fallback State -->
+        <div id="no-gpus-state" class="empty-state" style="display: none;">
+          <div class="empty-icon">⚡</div>
+          <h3>No matching NVIDIA GPUs found</h3>
+          <p id="no-gpus-msg">Try searching for a different GPU series, architecture, or memory size.</p>
+          <button id="reset-gpu-search-btn" class="reset-btn">Reset GPU Filter</button>
+        </div>
+      </section>
+
+      <!-- VIEW 4: NVIDIA DLSS 5.0 Neural Graphics & Deep Learning Super Sampling -->
+      <section id="dlss5-section" class="landing-section dlss5-section">
+        <!-- Reading Progress Indicator Bar -->
+        <div class="dlss5-progress-track">
+          <div id="dlss5-reading-bar" class="dlss5-progress-fill"></div>
+        </div>
+
+        <!-- Header Bar for DLSS 5 -->
+        <header id="dlss5-header-bar" class="games-header-bar dlss5-header-bar">
+          <div class="header-top-row">
+            <div class="header-title-box">
+              <div class="vault-badge dlss5-badge">
+                <span class="badge-pulse dlss5-pulse"></span>
+                <span>NVIDIA RTX AI CORE • ARCHITECTURAL DEEP DIVE</span>
+              </div>
+              <h2 class="vault-heading dlss5-heading">NVIDIA DLSS 5: The Neural Graphics Revolution</h2>
+              <p class="vault-subtitle">
+                <span>Next-Generation Neural Rendering</span>
+                <span class="sep">•</span>
+                <span>Speculative Multi-Frame Synthesis</span>
+                <span class="sep">•</span>
+                <span>Full Neural Radiance Fields</span>
+              </p>
+            </div>
+
+            <!-- Header Quick Badge -->
+            <div class="header-actions">
+              <div class="firestore-pill dlss5-pill" title="Hardware Requirement: 4th & 5th Gen Tensor Cores">
+                <span class="firestore-dot dlss5-dot"></span>
+                <span>Tensor Engine 5.0 Ready</span>
+              </div>
+              <div class="games-count-chip dlss5-chip">5.8x Frame Multiplier</div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Sticky Chapter Jump Nav Bar (Protected Frosted Container on Scroll) -->
+        <nav class="filter-pills-row dlss5-chapters-nav" id="dlss5-chapters-container">
+          <button class="genre-pill dlss5-chapter-pill active" data-target="dlss5-ch-overview">1. Architectural Paradigm</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-multiframe">2. Speculative Multi-Frame Gen</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-rayrecon">3. Neural Ray Reconstruction 2.0</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-micromesh">4. AI Geometry & Micro-Meshes</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-physics">5. Neural Physics Acceleration</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-reflex">6. Zero-Latency Reflex 3.0</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-matrix">7. Generational Benchmark Matrix</button>
+          <button class="genre-pill dlss5-chapter-pill" data-target="dlss5-ch-showcase">8. Live Video Showcase</button>
+        </nav>
+
+        <!-- Interactive DLSS 5 Neural Simulator Control Console -->
+        <div class="dlss5-simulator-card">
+          <div class="dlss5-sim-header">
+            <div class="dlss5-sim-title-group">
+              <span class="live-pulse-dot dlss5-sim-dot"></span>
+              <span class="dlss5-sim-tag">REAL-TIME DLSS 5 NEURAL PROFILE SIMULATOR</span>
+              <h3 class="dlss5-sim-title">Cyberpunk 2077: Phantom Liberty — Overdrive Path Tracing @ 4K</h3>
+            </div>
+            <div class="dlss5-mode-selector">
+              <button class="dlss5-mode-btn active" data-mode="ultra-perf">Ultra Performance (8K/4K)</button>
+              <button class="dlss5-mode-btn" data-mode="quality">Quality Mode</button>
+              <button class="dlss5-mode-btn" data-mode="balanced">Balanced Mode</button>
+              <button class="dlss5-mode-btn" data-mode="native">Native 4K (No DLSS)</button>
+            </div>
+          </div>
+
+          <!-- Telemetry KPI Strip -->
+          <div class="dlss5-telemetry-grid">
+            <div class="dlss5-tel-item">
+              <span class="dlss5-tel-label">Rendered Frame Rate</span>
+              <span class="dlss5-tel-val text-emerald" id="dlss5-telemetry-fps">184 FPS</span>
+              <span class="dlss5-tel-sub">Silky-smooth 144Hz+ OLED lock</span>
+            </div>
+            <div class="dlss5-tel-item">
+              <span class="dlss5-tel-label">System Click-to-Photon Latency</span>
+              <span class="dlss5-tel-val text-blue" id="dlss5-telemetry-latency">12.4 ms</span>
+              <span class="dlss5-tel-sub">Reflex 3.0 Warp sync active</span>
+            </div>
+            <div class="dlss5-tel-item">
+              <span class="dlss5-tel-label">Performance Scaling Multiplier</span>
+              <span class="dlss5-tel-val text-purple" id="dlss5-telemetry-multiplier">5.8x Multiplier</span>
+              <span class="dlss5-tel-sub">vs Native Path Traced 4K</span>
+            </div>
+            <div class="dlss5-tel-item">
+              <span class="dlss5-tel-label">GPU VRAM Footprint Saved</span>
+              <span class="dlss5-tel-val text-emerald" id="dlss5-telemetry-vram">6.2 GB saved</span>
+              <span class="dlss5-tel-sub">Lower internal resolution target</span>
+            </div>
+            <div class="dlss5-tel-item">
+              <span class="dlss5-tel-label">Tensor Engine Load</span>
+              <span class="dlss5-tel-val text-blue" id="dlss5-telemetry-tensor">94% Inference Utilization</span>
+              <span class="dlss5-tel-sub">FP4/FP8 Transformer core execution</span>
+            </div>
+          </div>
+
+          <!-- Profile Technical Explanation -->
+          <div class="dlss5-sim-desc-box">
+            <span class="dlss5-desc-tag">PIPELINE ANALYSIS</span>
+            <p id="dlss5-mode-desc" class="dlss5-desc-text">
+              DLSS 5 Ultra Performance Mode scales 1080p internal render targets to flawless 8K (7680x4320) or 4K with 3 synthesized neural frames per render pass, enabling silky-smooth 180+ FPS path tracing on Blackwell GPUs.
+            </p>
+          </div>
+        </div>
+
+        <!-- In-Depth Technical Chapters (Comprehensive Paragraphs with Scrolling Support) -->
+        <div class="dlss5-content-container">
+
+          <!-- Chapter 1 -->
+          <article class="dlss5-article-card" id="dlss5-ch-overview">
+            <div class="dlss5-article-badge">CHAPTER 01</div>
+            <h3 class="dlss5-article-title">The Architectural Paradigm Shift: From Optical Upscaling to Full Neural Graphics</h3>
+            
+            <p class="dlss5-p">
+              For over three decades, computer graphics adhered strictly to the deterministic rasterization pipeline. Every pixel displayed on a monitor was calculated through brute-force geometry projection, shading passes, and rasterization algorithms. When real-time ray tracing emerged with the launch of the NVIDIA Turing architecture in 2018, it quickly became apparent that Moore’s Law alone could not supply the cubic order of magnitude in compute power required to cast hundreds of rays per pixel in real time at high frame rates. Brute-force full path tracing would require dozens of kilowatts of energy and impractical silicon die areas if rendered traditionally.
+            </p>
+            <p class="dlss5-p">
+              <strong>NVIDIA DLSS 5.0 (Deep Learning Super Sampling 5)</strong> represents the definitive historical pivot from hybrid computing to an end-to-end <em>Autonomous Neural Rendering Pipeline</em>. Rather than viewing machine learning merely as a post-processing upscaler, DLSS 5 elevates artificial intelligence to the core orchestrator of light transport, geometric synthesis, and frame interpolation. In the DLSS 5 paradigm, the conventional rendering pipeline only calculates coarse bounding geometries and low-sample radiance probes. The 5th Generation Tensor Cores and dedicated Optical Flow Accelerators (OFA) of modern NVIDIA architectures execute multi-billion parameter neural models that reconstruct every pixel, photon bounce, and specular reflection with fidelity that demonstrably exceeds native TAA (Temporal Anti-Aliasing) render outputs.
+            </p>
+            <p class="dlss5-p">
+              By substituting brute-force computation with high-speed mathematical inference executed in custom FP4 and FP8 precision formats, DLSS 5 enables next-generation gaming engines such as Unreal Engine 5.5+, Decima, and REDengine to deliver cinematic path tracing in 4K and 8K resolutions at refresh rates well beyond 120 FPS—all while cutting total GPU power consumption by up to 38% compared to unassisted rendering.
+            </p>
+
+            <div class="dlss5-callout-grid">
+              <div class="dlss5-callout-item">
+                <span class="dlss5-callout-icon">🧠</span>
+                <div>
+                  <h4>Transformer-Based World Models</h4>
+                  <p>DLSS 5 replaces recurrent convolutional networks (CNNs) with bidirectional spatial-temporal vision transformers trained on petabytes of 64-sample-per-pixel path-traced offline data from NVIDIA DGX clusters.</p>
+                </div>
+              </div>
+              <div class="dlss5-callout-item">
+                <span class="dlss5-callout-icon">⚡</span>
+                <div>
+                  <h4>FP4 / FP8 Sparse Tensor Acceleration</h4>
+                  <p>Utilizes Blackwell's 5th Gen Tensor Core transformer engine, doubling inference throughput per clock cycle while maintaining 32-bit floating-point perceptual visual fidelity.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Chapter 2 -->
+          <article class="dlss5-article-card" id="dlss5-ch-multiframe">
+            <div class="dlss5-article-badge">CHAPTER 02</div>
+            <h3 class="dlss5-article-title">Speculative Multi-Frame Generation: Synthesizing Multiple Consecutive Frames</h3>
+
+            <p class="dlss5-p">
+              When NVIDIA introduced DLSS 3 in 2022, it stunned the industry by synthesizing entirely new intermediate frames using the hardware Optical Flow Accelerator (OFA) and motion vectors—generating 1 AI frame for every 1 rendered frame (a 2x frame multiplier). However, modern high-refresh OLED monitors running at 240Hz, 360Hz, and 480Hz demand significantly higher frame pacing.
+            </p>
+            <p class="dlss5-p">
+              <strong>DLSS 5 advances this concept into Speculative Multi-Frame Generation (SMFG)</strong>. Rather than a singular sequential interpolation, DLSS 5 leverages a bidirectional predictive model that generates up to <strong>three consecutive neural frames</strong> between rasterized keyframes, multiplying baseline performance by up to <strong>5.8x to 6.5x</strong>. The algorithm ingests temporal motion vectors, sub-pixel optical flow fields, camera velocity buffers, and scene depth passes.
+            </p>
+            <p class="dlss5-p">
+              Crucially, DLSS 5 solves the historic challenge of UI HUD ghosting and temporal artifacts through a proprietary <em>Neural Vector Masking (NVM)</em> sub-pass. Game interface overlays, reticles, text dialogues, and radar displays are segmented into an ultra-high precision vector layer. The synthesized intermediate frames interpolate only world-space geometries, compositing the interface layer with sub-pixel native crispness and zero blurring or ghost trails during high-speed camera rotation.
+            </p>
+          </article>
+
+          <!-- Chapter 3 -->
+          <article class="dlss5-article-card" id="dlss5-ch-rayrecon">
+            <div class="dlss5-article-badge">CHAPTER 03</div>
+            <h3 class="dlss5-article-title">Neural Ray Reconstruction 2.0 & Volumetric Radiance Fields (NeRF Caching)</h3>
+
+            <p class="dlss5-p">
+              Ray tracing and full path tracing are inherently stochastic: calculating every photon bounce in real-time results in speckled, noisy imagery that requires aggressive denoising. For years, game developers relied on hand-tuned spatial and temporal denoisers. While functional, these conventional denoisers frequently blur subtle water ripples, smear specular highlights across moving objects, and cause noticeable "boiling" artifacts on fine surfaces.
+            </p>
+            <p class="dlss5-p">
+              <strong>Neural Ray Reconstruction 2.0 in DLSS 5</strong> completely eliminates hand-tuned denoisers from the graphics pipeline. An AI network trained on billions of multi-bounce path-traced frames recognizes lighting patterns, material properties, and depth discontinuities directly. It intelligently reconstructs specular reflections, glossy micro-facet distributions, refraction caustics, and ambient occlusion while retaining high-frequency details such as razor-sharp wet asphalt highlights, glowing neon reflections, and lifelike skin subsurface scattering.
+            </p>
+            <p class="dlss5-p">
+              Furthermore, DLSS 5 introduces <strong>Neural Radiance Caching (NRC)</strong>. Using lightweight spatial neural networks residing in GPU L2 cache and VRAM, the engine dynamically learns the global illumination equilibrium of the environment. Light bouncing between rooms or off moving characters is queried from the neural radiance cache in microseconds, avoiding the catastrophic performance collapse that traditionally occurred during complex indoor-outdoor lighting transitions.
+            </p>
+          </article>
+
+          <!-- Chapter 4 -->
+          <article class="dlss5-article-card" id="dlss5-ch-micromesh">
+            <div class="dlss5-article-badge">CHAPTER 04</div>
+            <h3 class="dlss5-article-title">AI Geometry Synthesis & Micro-Mesh Detail Reconstruction</h3>
+
+            <p class="dlss5-p">
+              As display resolutions surge to 4K and 8K, geometry density—the number of triangles and vertices rendered per square centimeter—becomes the next critical bottleneck. Traditional game engines must transmit gigabytes of geometry data over PCIe lanes and store tens of millions of vertices in VRAM. Even advanced virtualized geometry systems like Nanite suffer from memory strain and CPU traversal overhead at extreme draw distances.
+            </p>
+            <p class="dlss5-p">
+              DLSS 5 expands the scope of deep learning into <strong>Neural Micro-Mesh Synthesis</strong>. Game engines submit low-to-medium polygon meshes along with coarse displacement vectors. The DLSS 5 neural pipeline synthesizes micro-surface geometry—such as gravel pebbles, bark crevices, textile weaves, and metallic abrasions—directly on the Tensor Cores in parallel with the shading pipeline. This breakthrough reduces geometric VRAM usage by over 50% while delivering unprecedented sub-pixel polygon density with zero pop-in or level-of-detail (LOD) stepping artifacts.
+            </p>
+          </article>
+
+          <!-- Chapter 5 -->
+          <article class="dlss5-article-card" id="dlss5-ch-physics">
+            <div class="dlss5-article-badge">CHAPTER 05</div>
+            <h3 class="dlss5-article-title">Neural Physics & Fluid Dynamics Acceleration</h3>
+
+            <p class="dlss5-p">
+              Modern triple-A titles increasingly feature complex environmental interactions: volumetric smoke, raging fires, destructible foliage, splashing water, and dynamic cloth. Historically, physics simulations ran at reduced tick rates (e.g., 30Hz or 60Hz) to prevent CPU bottlenecks, leading to disjointed animations during fast-paced 120Hz gameplay.
+            </p>
+            <p class="dlss5-p">
+              With DLSS 5, NVIDIA integrates <strong>Neural Physics Acceleration (NPA)</strong>. The physics solver computes low-resolution fluid grids and particle emitters, which the DLSS 5 neural physics network upsamples into volumetric density fields with billions of turbulent micro-vortices. Smoke rolls realistically through broken windows, fire illuminates particulate dust with accurate spectral dispersion, and water splashes dynamically coat game characters in real time without bogging down CPU threads.
+            </p>
+          </article>
+
+          <!-- Chapter 6 -->
+          <article class="dlss5-article-card" id="dlss5-ch-reflex">
+            <div class="dlss5-article-badge">CHAPTER 06</div>
+            <h3 class="dlss5-article-title">The Zero-Latency Paradox: Speculative Warping with NVIDIA Reflex 3.0</h3>
+
+            <p class="dlss5-p">
+              The fundamental skepticism surrounding frame generation has always centered on latency: if the GPU is interpolating frames, does the player experience input delay? In competitive esports and twitch-reaction gaming, high frame rates are useless if mouse input feels sluggish or detached.
+            </p>
+            <p class="dlss5-p">
+              DLSS 5 pairs natively with <strong>NVIDIA Reflex 3.0</strong> to conquer the latency paradox through <em>Speculative Asynchronous Warping</em>. Reflex 3.0 synchronizes the CPU game loop directly with GPU display refresh cycles, eliminating render queues entirely. Even when multiple neural frames are generated, the player's latest controller or mouse input is sampled just <strong>1.2 milliseconds</strong> before scanout. The final neural frame is warped speculatively using immediate real-time gyroscope and mouse delta inputs, delivering responsiveness that is actually <strong>faster than native rendering</strong> without frame generation (e.g. 12ms total system latency with DLSS 5 vs 84ms at native 4K).
+            </p>
+          </article>
+
+          <!-- Chapter 7: Generational Comparison Table -->
+          <article class="dlss5-article-card" id="dlss5-ch-matrix">
+            <div class="dlss5-article-badge">CHAPTER 07</div>
+            <h3 class="dlss5-article-title">Architectural Evolution: DLSS 1.0 Through DLSS 5.0 Benchmark Matrix</h3>
+            <p class="dlss5-p">
+              Explore the five generational milestones that transformed NVIDIA's AI rendering ecosystem from experimental anti-aliasing into the undisputed foundation of next-generation gaming:
+            </p>
+
+            <div class="table-responsive dlss5-table-wrap">
+              <table class="analytics-table dlss5-comparison-table">
+                <thead>
+                  <tr>
+                    <th>DLSS Generation</th>
+                    <th>Year / Architecture</th>
+                    <th>Core Technology</th>
+                    <th>FPS Multiplier</th>
+                    <th>Ray Tracing Denoising</th>
+                    <th>Geometry / Physics AI</th>
+                    <th>Reflex Latency Class</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong class="text-white">DLSS 1.0</strong></td>
+                    <td>2018 • Turing (RTX 20)</td>
+                    <td>Spatial Auto-Encoder (Per-Game Model)</td>
+                    <td><span class="dlss-mult-badge">1.4x - 1.6x</span></td>
+                    <td>None (Traditional Denoiser)</td>
+                    <td>None</td>
+                    <td>Pre-Reflex (~65ms)</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="text-white">DLSS 2.0 - 2.4</strong></td>
+                    <td>2020 • Ampere (RTX 30)</td>
+                    <td>Temporal Feedback & Motion Vectors</td>
+                    <td><span class="dlss-mult-badge">1.8x - 2.2x</span></td>
+                    <td>None (Hand-Tuned Spatio-Temporal)</td>
+                    <td>None</td>
+                    <td>Reflex 1.0 (~35ms)</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="text-white">DLSS 3.0 - 3.1</strong></td>
+                    <td>2022 • Ada Lovelace (RTX 40)</td>
+                    <td>AI Frame Generation + Optical Flow</td>
+                    <td><span class="dlss-mult-badge">2.8x - 3.4x</span></td>
+                    <td>Hand-Tuned Denoisers</td>
+                    <td>None</td>
+                    <td>Reflex 2.0 (~24ms)</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="text-white">DLSS 3.5</strong></td>
+                    <td>2023 • Ada Lovelace & Ampere</td>
+                    <td>Ray Reconstruction (Neural Denoiser)</td>
+                    <td><span class="dlss-mult-badge">3.5x - 4.2x</span></td>
+                    <td>Neural Ray Reconstruction 1.0</td>
+                    <td>None</td>
+                    <td>Reflex 2.0 (~22ms)</td>
+                  </tr>
+                  <tr class="dlss5-highlight-row">
+                    <td><strong class="text-emerald">DLSS 5.0 (Latest)</strong></td>
+                    <td>2025+ • Blackwell (RTX 50)</td>
+                    <td>Full Neural World Model & Speculative SMFG</td>
+                    <td><span class="dlss-mult-badge text-emerald" style="background: rgba(118,185,0,0.2); border-color: #76b900;">4.8x - 6.5x</span></td>
+                    <td>Neural RR 2.0 + Radiance Caching</td>
+                    <td>AI Micro-Meshes & Neural Physics</td>
+                    <td>Reflex 3.0 Speculative (12.4ms)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Video Showcase Card: Placed directly below Chapter 7 -->
+          <article class="dlss5-article-card dlss5-video-showcase-card" id="dlss5-ch-showcase">
+            <div class="dlss5-article-badge">LIVE DEMONSTRATION</div>
+            <h3 class="dlss5-article-title">DLSS 5 Neural Reconstruction in Motion: High-Fidelity Gameplay Capture</h3>
+            <p class="dlss5-p">
+              Observe the real-time temporal stability, micro-facet specular clarity, and seamless speculative frame synthesis in action. Notice the complete absence of disocclusion ghosting, shimmering foliage edges, or motion blur smearing—rendered with full autonomous AI ray reconstruction.
+            </p>
+
+            <div class="dlss5-video-wrapper">
+              <div class="dlss5-video-ambient-glow"></div>
+              <div class="dlss5-video-frame">
+                <video 
+                  id="dlss5-showcase-video" 
+                  class="dlss5-video-player" 
+                  autoplay 
+                  loop 
+                  muted 
+                  playsinline 
+                  preload="auto"
+                >
+                  <source src="dlss5-demo.mp4" type="video/mp4" />
+                  <source src="clideo_editor_628ea86349b94769a37455cad094ffee (1).mp4" type="video/mp4" />
+                  Your browser does not support HTML5 video streaming.
+                </video>
+
+                <!-- Floating Overlays on Video -->
+                <div class="dlss5-video-overlay-top">
+                  <div class="dlss5-video-pill live-pill">
+                    <span class="live-pulse-dot"></span>
+                    <span>4K 120 FPS STREAM</span>
+                  </div>
+                  <div class="dlss5-video-pill mode-pill">
+                    <span>DLSS 5 PATH TRACING ON</span>
+                  </div>
+                </div>
+
+                <!-- Custom Floating Quick Controls (Play/Pause & Sound Toggle) -->
+                <div class="dlss5-video-controls-overlay">
+                  <button id="dlss5-video-toggle-play" class="dlss5-vid-ctrl-btn" title="Pause / Resume Video">
+                    <svg id="dlss5-icon-pause" viewBox="0 0 24 24" class="vid-icon">
+                      <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                    <svg id="dlss5-icon-play" viewBox="0 0 24 24" class="vid-icon" style="display: none;">
+                      <path fill="currentColor" d="M8 5v14l11-7z"/>
+                    </svg>
+                  </button>
+                  <button id="dlss5-video-toggle-sound" class="dlss5-vid-ctrl-btn" title="Toggle Audio">
+                    <svg id="dlss5-icon-mute" viewBox="0 0 24 24" class="vid-icon">
+                      <path fill="currentColor" d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+                    </svg>
+                    <svg id="dlss5-icon-unmute" viewBox="0 0 24 24" class="vid-icon" style="display: none;">
+                      <path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Real-time Video Telemetry Strip -->
+              <div class="dlss5-video-meta-strip">
+                <div class="dlss5-video-meta-item">
+                  <span class="dlss5-meta-label">Temporal Stability</span>
+                  <span class="dlss5-meta-val text-emerald">99.8% Coherence</span>
+                </div>
+                <div class="dlss5-video-meta-item">
+                  <span class="dlss5-meta-label">Disocclusion Trails</span>
+                  <span class="dlss5-meta-val text-blue">Zero Ghosting</span>
+                </div>
+                <div class="dlss5-video-meta-item">
+                  <span class="dlss5-meta-label">AI Inference Engine</span>
+                  <span class="dlss5-meta-val text-purple">Tensor Ray Denoiser 2.0</span>
+                </div>
+                <div class="dlss5-video-meta-item">
+                  <span class="dlss5-meta-label">Speculative Multiplier</span>
+                  <span class="dlss5-meta-val text-emerald">5.8x Frame Synthesis</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Game Details Modal -->
+    <div id="game-modal" class="modal-overlay" style="display: none;">
+      <div class="modal-backdrop" id="game-modal-backdrop"></div>
+      <div class="modal-card">
+        <button id="game-modal-close" class="modal-close-btn" title="Close">✕</button>
+        <div class="modal-cover-wrapper">
+          <img id="modal-game-img" src="" alt="Game Poster" class="modal-cover-img" />
+          <div class="modal-cover-gradient"></div>
+          <div class="modal-badges-top">
+            <span id="modal-game-rating" class="rating-badge-large">★ 9.8</span>
+            <span id="modal-game-year" class="year-badge-large">2023</span>
+          </div>
+        </div>
+        <div class="modal-body">
+          <span id="modal-game-genre" class="genre-pill modal-genre">Action RPG</span>
+          <h2 id="modal-game-title" class="modal-title">Game Title</h2>
+
+          <div class="modal-stats-grid">
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Active Players</span>
+              <span id="modal-game-active" class="modal-stat-val text-emerald">240,000 Online</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Concurrent Peak</span>
+              <span id="modal-game-peak" class="modal-stat-val text-blue">875,000 Peak</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Catalog ID</span>
+              <span id="modal-game-id" class="modal-stat-val mono">game-001</span>
+            </div>
+          </div>
+
+          <div class="modal-highlights">
+            <div class="highlight-chip">⚡ PS5 Enhanced</div>
+            <div class="highlight-chip">🎮 DualSense Haptics</div>
+            <div class="highlight-chip">🔊 3D Tempest Audio</div>
+            <div class="highlight-chip">⚡ Instant Cloud Firestore</div>
+          </div>
+
+          <div class="modal-actions">
+            <button id="modal-launch-btn" class="modal-primary-btn">Launch in Library</button>
+            <button id="modal-fav-btn" class="modal-secondary-btn">Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Profile Modal -->
+    <div id="profile-modal" class="modal-overlay" style="display: none;">
+      <div class="modal-backdrop" id="profile-modal-backdrop"></div>
+      <div class="profile-modal-card">
+        <button id="profile-modal-close" class="modal-close-btn" title="Close">✕</button>
+        <div class="profile-modal-header">
+          <div class="avatar-ring-large">
+            <img id="profile-modal-avatar" src="" alt="Player Avatar" class="avatar-large" />
+          </div>
+          <div class="profile-modal-info">
+            <span class="badge-online">Active DualSense Pilot</span>
+            <h2 id="profile-modal-name" class="profile-modal-name">Player Name</h2>
+            <p id="profile-modal-email" class="profile-modal-email">player@example.com</p>
+          </div>
+        </div>
+
+        <div class="profile-details-card">
+          <div class="detail-row">
+            <span class="detail-label">Database Sync</span>
+            <span class="detail-value text-emerald">Cloud Firestore (Active)</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">User UID</span>
+            <span id="profile-modal-uid" class="detail-value mono">UID: ...</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Games Collection</span>
+            <span id="profile-modal-games-count" class="detail-value text-blue">200 Games Cached</span>
+          </div>
+        </div>
+
+        <div class="profile-modal-actions">
+          <button id="profile-signout-btn" class="logout-btn" style="width: 100%;">Sign Out of Portal</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NVIDIA GPU NVML Details Modal (Added for GPU click inspection) -->
+    <div id="gpu-modal" class="modal-overlay" style="display: none;">
+      <div class="modal-backdrop" id="gpu-modal-backdrop"></div>
+      <div class="modal-card gpu-modal-card">
+        <button id="gpu-modal-close" class="modal-close-btn" title="Close">✕</button>
+        <div class="modal-cover-wrapper gpu-cover-wrapper">
+          <img id="modal-gpu-img" src="" alt="GPU Cover" class="modal-cover-img" />
+          <div class="modal-cover-gradient"></div>
+          <div class="modal-badges-top">
+            <span id="modal-gpu-arch-badge" class="rating-badge-large">Ada Lovelace</span>
+            <span id="modal-gpu-year" class="year-badge-large">2024</span>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="gpu-modal-header-row">
+            <div>
+              <span id="modal-gpu-series" class="genre-pill modal-genre">GeForce RTX 40 Series</span>
+              <h2 id="modal-gpu-title" class="modal-title">NVIDIA GeForce RTX 4090</h2>
+            </div>
+            <div class="gpu-msrp-tag" id="modal-gpu-msrp">$1,599 USD</div>
+          </div>
+
+          <!-- Comprehensive NVML Spec Matrix Grid -->
+          <div class="gpu-spec-section-title">NVML ARCHITECTURE & HARDWARE TELEMETRY</div>
+          <div class="modal-stats-grid gpu-stats-grid">
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">CUDA Cores</span>
+              <span id="modal-gpu-cuda" class="modal-stat-val text-emerald">16,384 Cores</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">VRAM Capacity</span>
+              <span id="modal-gpu-vram" class="modal-stat-val text-blue">24 GB GDDR6X</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Memory Bus & Bandwidth</span>
+              <span id="modal-gpu-bandwidth" class="modal-stat-val">384-bit • 1,008 GB/s</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Boost / Base Clock</span>
+              <span id="modal-gpu-clocks" class="modal-stat-val">2,520 / 2,235 MHz</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">TDP Power Limit</span>
+              <span id="modal-gpu-tdp" class="modal-stat-val text-emerald">450W (Rec. 850W PSU)</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Silicon & Process</span>
+              <span id="modal-gpu-process" class="modal-stat-val">AD102 • TSMC 4N</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Tensor Cores (AI)</span>
+              <span id="modal-gpu-tensor" class="modal-stat-val text-purple">512 (4th Gen)</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">Ray Tracing Cores</span>
+              <span id="modal-gpu-rt" class="modal-stat-val">128 (3rd Gen)</span>
+            </div>
+            <div class="modal-stat-box">
+              <span class="modal-stat-lbl">FP32 Compute Throughput</span>
+              <span id="modal-gpu-tflops" class="modal-stat-val text-blue">82.6 TFLOPS</span>
+            </div>
+          </div>
+
+          <!-- Feature Chips -->
+          <div class="gpu-spec-section-title">NVIDIA ARCHITECTURAL HIGHLIGHTS</div>
+          <div class="modal-highlights" id="modal-gpu-features">
+            <!-- Chips injected dynamically -->
+          </div>
+
+          <!-- NVML API Live Raw Data Viewer -->
+          <div class="nvml-raw-box">
+            <div class="nvml-raw-header">
+              <span class="mono">NVML Device Query Handle (JSON)</span>
+              <span class="nvml-status-dot-mini"></span>
+            </div>
+            <pre class="nvml-raw-code" id="modal-gpu-raw-json"></pre>
+          </div>
+
+          <div class="modal-actions">
+            <button id="modal-gpu-launch-btn" class="modal-primary-btn">Simulate NVML Benchmark</button>
+            <button id="modal-gpu-fav-btn" class="modal-secondary-btn">Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast-notify" class="toast-notify" style="display: none;">
+      <span id="toast-text">Message</span>
+    </div>
+  </div>
+
+  <!-- Scroll Distance Track (Enables smooth mouse scroll rotation) -->
+  <div class="scroll-track" id="main-scroll-track"></div>
+
+  <!-- Minimal Scroll Hint -->
+  <div id="scroll-hint" class="scroll-hint">
+    <div class="mouse-icon">
+      <div class="mouse-wheel"></div>
+    </div>
+    <span class="scroll-text">Scroll to rotate controller</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script type="module" src="analytics.js"></script>
+  <script type="module" src="gpu.js"></script>
+  <script type="module" src="dlss5.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+
+</html>

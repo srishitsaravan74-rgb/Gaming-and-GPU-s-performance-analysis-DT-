@@ -1,0 +1,2004 @@
+{
+    "games": [
+        {
+            "id": "game-001",
+            "title": "Elden Ring",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 9.5,
+            "activePlayers": 185000,
+            "concurrentPeak": 953000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg"
+        },
+        {
+            "id": "game-002",
+            "title": "Cyberpunk 2077",
+            "genre": "Action RPG",
+            "releaseYear": 2020,
+            "rating": 8.7,
+            "activePlayers": 95000,
+            "concurrentPeak": 1054000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg"
+        },
+        {
+            "id": "game-003",
+            "title": "VALORANT",
+            "genre": "Tactical Shooter",
+            "releaseYear": 2020,
+            "rating": 8.5,
+            "activePlayers": 520000,
+            "concurrentPeak": 1800000,
+            "imageUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvt.jpg"
+        },
+        {
+            "id": "game-004",
+            "title": "Apex Legends",
+            "genre": "Battle Royale",
+            "releaseYear": 2019,
+            "rating": 8.2,
+            "activePlayers": 310000,
+            "concurrentPeak": 624000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg"
+        },
+        {
+            "id": "game-005",
+            "title": "Baldur's Gate 3",
+            "genre": "CRPG",
+            "releaseYear": 2023,
+            "rating": 9.8,
+            "activePlayers": 240000,
+            "concurrentPeak": 875000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg"
+        },
+        {
+            "id": "game-006",
+            "title": "Fortnite",
+            "genre": "Battle Royale",
+            "releaseYear": 2017,
+            "rating": 8,
+            "activePlayers": 850000,
+            "concurrentPeak": 3500000,
+            "imageUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kku.jpg"
+        },
+        {
+            "id": "game-007",
+            "title": "Red Dead Redemption 2",
+            "genre": "Open World",
+            "releaseYear": 2018,
+            "rating": 9.7,
+            "activePlayers": 140000,
+            "concurrentPeak": 730000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg"
+        },
+        {
+            "id": "game-008",
+            "title": "Grand Theft Auto V",
+            "genre": "Open World",
+            "releaseYear": 2013,
+            "rating": 9.6,
+            "activePlayers": 450000,
+            "concurrentPeak": 2500000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
+        },
+        {
+            "id": "game-009",
+            "title": "God of War Ragnarök",
+            "genre": "Action-Adventure",
+            "releaseYear": 2022,
+            "rating": 9.6,
+            "activePlayers": 90000,
+            "concurrentPeak": 480000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg"
+        },
+        {
+            "id": "game-010",
+            "title": "The Witcher 3: Wild Hunt",
+            "genre": "Action RPG",
+            "releaseYear": 2015,
+            "rating": 9.8,
+            "activePlayers": 110000,
+            "concurrentPeak": 103000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg"
+        },
+        {
+            "id": "game-011",
+            "title": "Call of Duty: Modern Warfare III",
+            "genre": "FPS",
+            "releaseYear": 2023,
+            "rating": 7.5,
+            "activePlayers": 380000,
+            "concurrentPeak": 490000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2519060/header.jpg"
+        },
+        {
+            "id": "game-012",
+            "title": "Starfield",
+            "genre": "Sci-Fi RPG",
+            "releaseYear": 2023,
+            "rating": 7.8,
+            "activePlayers": 65000,
+            "concurrentPeak": 330000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg"
+        },
+        {
+            "id": "game-013",
+            "title": "Hogwarts Legacy",
+            "genre": "Action RPG",
+            "releaseYear": 2023,
+            "rating": 8.8,
+            "activePlayers": 85000,
+            "concurrentPeak": 879000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg"
+        },
+        {
+            "id": "game-014",
+            "title": "Resident Evil 4 Remake",
+            "genre": "Survival Horror",
+            "releaseYear": 2023,
+            "rating": 9.3,
+            "activePlayers": 42000,
+            "concurrentPeak": 168000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
+        },
+        {
+            "id": "game-015",
+            "title": "Spider-Man 2",
+            "genre": "Action-Adventure",
+            "releaseYear": 2023,
+            "rating": 9,
+            "activePlayers": 125000,
+            "concurrentPeak": 310000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg"
+        },
+        {
+            "id": "game-016",
+            "title": "The Legend of Zelda: Tears of the Kingdom",
+            "genre": "Action-Adventure",
+            "releaseYear": 2023,
+            "rating": 9.7,
+            "activePlayers": 310000,
+            "concurrentPeak": 980000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/t/the-legend-of-zelda-tears-of-the-kingdom-switch/hero"
+        },
+        {
+            "id": "game-017",
+            "title": "Monster Hunter: World",
+            "genre": "Action RPG",
+            "releaseYear": 2018,
+            "rating": 9,
+            "activePlayers": 160000,
+            "concurrentPeak": 334000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg"
+        },
+        {
+            "id": "game-018",
+            "title": "Diablo IV",
+            "genre": "Action RPG",
+            "releaseYear": 2023,
+            "rating": 8,
+            "activePlayers": 220000,
+            "concurrentPeak": 700000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2344520/header.jpg"
+        },
+        {
+            "id": "game-019",
+            "title": "Forza Horizon 5",
+            "genre": "Racing",
+            "releaseYear": 2021,
+            "rating": 9.2,
+            "activePlayers": 130000,
+            "concurrentPeak": 150000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
+        },
+        {
+            "id": "game-020",
+            "title": "Horizon Forbidden West",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 8.9,
+            "activePlayers": 75000,
+            "concurrentPeak": 250000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg"
+        },
+        {
+            "id": "game-021",
+            "title": "Black Myth: Wukong",
+            "genre": "Action RPG",
+            "releaseYear": 2024,
+            "rating": 9.1,
+            "activePlayers": 430000,
+            "concurrentPeak": 2400000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg"
+        },
+        {
+            "id": "game-022",
+            "title": "Helldivers 2",
+            "genre": "Co-op Shooter",
+            "releaseYear": 2024,
+            "rating": 8.9,
+            "activePlayers": 290000,
+            "concurrentPeak": 458000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg"
+        },
+        {
+            "id": "game-023",
+            "title": "Final Fantasy XVI",
+            "genre": "Action RPG",
+            "releaseYear": 2023,
+            "rating": 8.7,
+            "activePlayers": 68000,
+            "concurrentPeak": 180000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2515020/header.jpg"
+        },
+        {
+            "id": "game-024",
+            "title": "Tekken 8",
+            "genre": "Fighting",
+            "releaseYear": 2024,
+            "rating": 8.8,
+            "activePlayers": 45000,
+            "concurrentPeak": 49000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg"
+        },
+        {
+            "id": "game-025",
+            "title": "Street Fighter 6",
+            "genre": "Fighting",
+            "releaseYear": 2023,
+            "rating": 9.2,
+            "activePlayers": 50000,
+            "concurrentPeak": 70000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg"
+        },
+        {
+            "id": "game-026",
+            "title": "Assassin's Creed Valhalla",
+            "genre": "Action RPG",
+            "releaseYear": 2020,
+            "rating": 8.1,
+            "activePlayers": 82000,
+            "concurrentPeak": 120000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg"
+        },
+        {
+            "id": "game-027",
+            "title": "Ghost of Tsushima",
+            "genre": "Action-Adventure",
+            "releaseYear": 2020,
+            "rating": 9.3,
+            "activePlayers": 98000,
+            "concurrentPeak": 77000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg"
+        },
+        {
+            "id": "game-028",
+            "title": "The Last of Us Part II",
+            "genre": "Action-Adventure",
+            "releaseYear": 2020,
+            "rating": 9.4,
+            "activePlayers": 60000,
+            "concurrentPeak": 150000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png"
+        },
+        {
+            "id": "game-029",
+            "title": "Overwatch 2",
+            "genre": "Hero Shooter",
+            "releaseYear": 2022,
+            "rating": 7.2,
+            "activePlayers": 340000,
+            "concurrentPeak": 750000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg"
+        },
+        {
+            "id": "game-030",
+            "title": "Destiny 2",
+            "genre": "FPS / Looter Shooter",
+            "releaseYear": 2017,
+            "rating": 8.3,
+            "activePlayers": 210000,
+            "concurrentPeak": 316000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1085660/header.jpg"
+        },
+        {
+            "id": "game-031",
+            "title": "The Elder Scrolls V: Skyrim",
+            "genre": "Action RPG",
+            "releaseYear": 2011,
+            "rating": 9.6,
+            "activePlayers": 120000,
+            "concurrentPeak": 287000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg"
+        },
+        {
+            "id": "game-032",
+            "title": "Fallout 4",
+            "genre": "Action RPG",
+            "releaseYear": 2015,
+            "rating": 8.7,
+            "activePlayers": 95000,
+            "concurrentPeak": 472000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg"
+        },
+        {
+            "id": "game-033",
+            "title": "Dark Souls III",
+            "genre": "Action RPG",
+            "releaseYear": 2016,
+            "rating": 9.4,
+            "activePlayers": 48000,
+            "concurrentPeak": 129000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg"
+        },
+        {
+            "id": "game-034",
+            "title": "Sekiro: Shadows Die Twice",
+            "genre": "Action RPG",
+            "releaseYear": 2019,
+            "rating": 9.5,
+            "activePlayers": 32000,
+            "concurrentPeak": 125000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg"
+        },
+        {
+            "id": "game-035",
+            "title": "Bloodborne",
+            "genre": "Action RPG",
+            "releaseYear": 2015,
+            "rating": 9.6,
+            "activePlayers": 28000,
+            "concurrentPeak": 90000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg"
+        },
+        {
+            "id": "game-036",
+            "title": "Far Cry 6",
+            "genre": "FPS",
+            "releaseYear": 2021,
+            "rating": 7.6,
+            "activePlayers": 41000,
+            "concurrentPeak": 95000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2369390/header.jpg"
+        },
+        {
+            "id": "game-037",
+            "title": "Rainbow Six Siege",
+            "genre": "Tactical Shooter",
+            "releaseYear": 2015,
+            "rating": 8.6,
+            "activePlayers": 280000,
+            "concurrentPeak": 201000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/359550/header.jpg"
+        },
+        {
+            "id": "game-038",
+            "title": "EA Sports FC 24",
+            "genre": "Sports",
+            "releaseYear": 2023,
+            "rating": 7.4,
+            "activePlayers": 490000,
+            "concurrentPeak": 110000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2195250/header.jpg"
+        },
+        {
+            "id": "game-039",
+            "title": "NBA 2K24",
+            "genre": "Sports",
+            "releaseYear": 2023,
+            "rating": 6.8,
+            "activePlayers": 180000,
+            "concurrentPeak": 85000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2338770/header.jpg"
+        },
+        {
+            "id": "game-040",
+            "title": "Gran Turismo 7",
+            "genre": "Racing",
+            "releaseYear": 2022,
+            "rating": 8.7,
+            "activePlayers": 64000,
+            "concurrentPeak": 80000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Gran_Turismo_7_cover_art.jpg"
+        },
+        {
+            "id": "game-041",
+            "title": "Death Stranding",
+            "genre": "Action-Adventure",
+            "releaseYear": 2019,
+            "rating": 8.6,
+            "activePlayers": 29000,
+            "concurrentPeak": 32000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg"
+        },
+        {
+            "id": "game-042",
+            "title": "Control",
+            "genre": "Action-Adventure",
+            "releaseYear": 2019,
+            "rating": 8.8,
+            "activePlayers": 19000,
+            "concurrentPeak": 27000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg"
+        },
+        {
+            "id": "game-043",
+            "title": "Alan Wake 2",
+            "genre": "Survival Horror",
+            "releaseYear": 2023,
+            "rating": 9.2,
+            "activePlayers": 38000,
+            "concurrentPeak": 55000,
+            "imageUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ecc.jpg"
+        },
+        {
+            "id": "game-044",
+            "title": "Devil May Cry 5",
+            "genre": "Hack and Slash",
+            "releaseYear": 2019,
+            "rating": 9.1,
+            "activePlayers": 22000,
+            "concurrentPeak": 88000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg"
+        },
+        {
+            "id": "game-045",
+            "title": "Monster Hunter Rise",
+            "genre": "Action RPG",
+            "releaseYear": 2021,
+            "rating": 8.7,
+            "activePlayers": 72000,
+            "concurrentPeak": 231000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg"
+        },
+        {
+            "id": "game-046",
+            "title": "Dragon's Dogma 2",
+            "genre": "Action RPG",
+            "releaseYear": 2024,
+            "rating": 8.5,
+            "activePlayers": 115000,
+            "concurrentPeak": 228000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg"
+        },
+        {
+            "id": "game-047",
+            "title": "Payday 3",
+            "genre": "Co-op FPS",
+            "releaseYear": 2023,
+            "rating": 6.2,
+            "activePlayers": 8000,
+            "concurrentPeak": 77000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1272080/header.jpg"
+        },
+        {
+            "id": "game-048",
+            "title": "Dead Space Remake",
+            "genre": "Survival Horror",
+            "releaseYear": 2023,
+            "rating": 9,
+            "activePlayers": 18000,
+            "concurrentPeak": 30000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg"
+        },
+        {
+            "id": "game-049",
+            "title": "Battlefield 2042",
+            "genre": "FPS",
+            "releaseYear": 2021,
+            "rating": 6.5,
+            "activePlayers": 68000,
+            "concurrentPeak": 107000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg"
+        },
+        {
+            "id": "game-050",
+            "title": "Halo Infinite",
+            "genre": "FPS",
+            "releaseYear": 2021,
+            "rating": 7.8,
+            "activePlayers": 42000,
+            "concurrentPeak": 272000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1240440/header.jpg"
+        },
+        {
+            "id": "game-051",
+            "title": "Star Wars Jedi: Survivor",
+            "genre": "Action-Adventure",
+            "releaseYear": 2023,
+            "rating": 8.6,
+            "activePlayers": 34000,
+            "concurrentPeak": 67000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg"
+        },
+        {
+            "id": "game-052",
+            "title": "Star Wars Jedi: Fallen Order",
+            "genre": "Action-Adventure",
+            "releaseYear": 2019,
+            "rating": 8.5,
+            "activePlayers": 21000,
+            "concurrentPeak": 46000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1172380/header.jpg"
+        },
+        {
+            "id": "game-053",
+            "title": "Mortal Kombat 1",
+            "genre": "Fighting",
+            "releaseYear": 2023,
+            "rating": 8.2,
+            "activePlayers": 28000,
+            "concurrentPeak": 38000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1971870/header.jpg"
+        },
+        {
+            "id": "game-054",
+            "title": "Ratchet & Clank: Rift Apart",
+            "genre": "Platformer",
+            "releaseYear": 2021,
+            "rating": 8.9,
+            "activePlayers": 16000,
+            "concurrentPeak": 25000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1895880/header.jpg"
+        },
+        {
+            "id": "game-055",
+            "title": "Demon's Souls Remake",
+            "genre": "Action RPG",
+            "releaseYear": 2020,
+            "rating": 9.2,
+            "activePlayers": 23000,
+            "concurrentPeak": 40000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg"
+        },
+        {
+            "id": "game-056",
+            "title": "Returnal",
+            "genre": "Roguelike / TPS",
+            "releaseYear": 2021,
+            "rating": 8.7,
+            "activePlayers": 14000,
+            "concurrentPeak": 17000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1649240/header.jpg"
+        },
+        {
+            "id": "game-057",
+            "title": "Sifu",
+            "genre": "Beat 'em up",
+            "releaseYear": 2022,
+            "rating": 8.6,
+            "activePlayers": 19000,
+            "concurrentPeak": 22000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg"
+        },
+        {
+            "id": "game-058",
+            "title": "Armored Core VI: Fires of Rubicon",
+            "genre": "Mecha Action",
+            "releaseYear": 2023,
+            "rating": 8.9,
+            "activePlayers": 39000,
+            "concurrentPeak": 156000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg"
+        },
+        {
+            "id": "game-059",
+            "title": "Lies of P",
+            "genre": "Action RPG",
+            "releaseYear": 2023,
+            "rating": 8.8,
+            "activePlayers": 41000,
+            "concurrentPeak": 60000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg"
+        },
+        {
+            "id": "game-060",
+            "title": "Lords of the Fallen",
+            "genre": "Action RPG",
+            "releaseYear": 2023,
+            "rating": 7.4,
+            "activePlayers": 22000,
+            "concurrentPeak": 43000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg"
+        },
+        {
+            "id": "game-061",
+            "title": "Persona 5 Royal",
+            "genre": "JRPG",
+            "releaseYear": 2019,
+            "rating": 9.5,
+            "activePlayers": 35000,
+            "concurrentPeak": 35000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg"
+        },
+        {
+            "id": "game-062",
+            "title": "Persona 3 Reload",
+            "genre": "JRPG",
+            "releaseYear": 2024,
+            "rating": 8.9,
+            "activePlayers": 29000,
+            "concurrentPeak": 45000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg"
+        },
+        {
+            "id": "game-063",
+            "title": "Like a Dragon: Infinite Wealth",
+            "genre": "Turn-based RPG",
+            "releaseYear": 2024,
+            "rating": 9.1,
+            "activePlayers": 31000,
+            "concurrentPeak": 46000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg"
+        },
+        {
+            "id": "game-064",
+            "title": "Yakuza: Like a Dragon",
+            "genre": "Turn-based RPG",
+            "releaseYear": 2020,
+            "rating": 8.9,
+            "activePlayers": 21000,
+            "concurrentPeak": 25000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg"
+        },
+        {
+            "id": "game-065",
+            "title": "Final Fantasy VII Rebirth",
+            "genre": "Action RPG",
+            "releaseYear": 2024,
+            "rating": 9.3,
+            "activePlayers": 88000,
+            "concurrentPeak": 120000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/7/75/Boxart_for_Final_Fantasy_VII_Rebirth.png"
+        },
+        {
+            "id": "game-066",
+            "title": "Final Fantasy VII Remake Intergrade",
+            "genre": "Action RPG",
+            "releaseYear": 2021,
+            "rating": 8.9,
+            "activePlayers": 30000,
+            "concurrentPeak": 41000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1462040/header.jpg"
+        },
+        {
+            "id": "game-067",
+            "title": "Mass Effect Legendary Edition",
+            "genre": "Sci-Fi RPG",
+            "releaseYear": 2021,
+            "rating": 9.2,
+            "activePlayers": 27000,
+            "concurrentPeak": 59000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg"
+        },
+        {
+            "id": "game-068",
+            "title": "Dragon Age: Inquisition",
+            "genre": "Action RPG",
+            "releaseYear": 2014,
+            "rating": 8.8,
+            "activePlayers": 18000,
+            "concurrentPeak": 49000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg"
+        },
+        {
+            "id": "game-069",
+            "title": "Kingdom Come: Deliverance II",
+            "genre": "RPG",
+            "releaseYear": 2025,
+            "rating": 9,
+            "activePlayers": 110000,
+            "concurrentPeak": 210000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg"
+        },
+        {
+            "id": "game-070",
+            "title": "Assassin's Creed Mirage",
+            "genre": "Action-Adventure",
+            "releaseYear": 2023,
+            "rating": 7.7,
+            "activePlayers": 33000,
+            "concurrentPeak": 40000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg"
+        },
+        {
+            "id": "game-071",
+            "title": "Assassin's Creed Odyssey",
+            "genre": "Action RPG",
+            "releaseYear": 2018,
+            "rating": 8.6,
+            "activePlayers": 45000,
+            "concurrentPeak": 62000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg"
+        },
+        {
+            "id": "game-072",
+            "title": "Assassin's Creed Origins",
+            "genre": "Action RPG",
+            "releaseYear": 2017,
+            "rating": 8.5,
+            "activePlayers": 31000,
+            "concurrentPeak": 56000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg"
+        },
+        {
+            "id": "game-073",
+            "title": "Watch Dogs: Legion",
+            "genre": "Action-Adventure",
+            "releaseYear": 2020,
+            "rating": 7,
+            "activePlayers": 12000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2239550/header.jpg"
+        },
+        {
+            "id": "game-074",
+            "title": "The Crew Motorfest",
+            "genre": "Racing",
+            "releaseYear": 2023,
+            "rating": 7.8,
+            "activePlayers": 28000,
+            "concurrentPeak": 35000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2698940/header.jpg"
+        },
+        {
+            "id": "game-075",
+            "title": "Need for Speed Unbound",
+            "genre": "Racing",
+            "releaseYear": 2022,
+            "rating": 7.3,
+            "activePlayers": 22000,
+            "concurrentPeak": 29000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1846380/header.jpg"
+        },
+        {
+            "id": "game-076",
+            "title": "F1 23",
+            "genre": "Racing",
+            "releaseYear": 2023,
+            "rating": 8.2,
+            "activePlayers": 34000,
+            "concurrentPeak": 22000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2108330/header.jpg"
+        },
+        {
+            "id": "game-077",
+            "title": "Dirt 5",
+            "genre": "Racing",
+            "releaseYear": 2020,
+            "rating": 7.2,
+            "activePlayers": 9000,
+            "concurrentPeak": 12000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1038250/header.jpg"
+        },
+        {
+            "id": "game-078",
+            "title": "Hitman 3 (World of Assassination)",
+            "genre": "Stealth",
+            "releaseYear": 2021,
+            "rating": 8.9,
+            "activePlayers": 32000,
+            "concurrentPeak": 28000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg"
+        },
+        {
+            "id": "game-079",
+            "title": "Splinter Cell: Conviction",
+            "genre": "Stealth",
+            "releaseYear": 2010,
+            "rating": 8,
+            "activePlayers": 5000,
+            "concurrentPeak": 11000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/33220/header.jpg"
+        },
+        {
+            "id": "game-080",
+            "title": "Metal Gear Solid V: The Phantom Pain",
+            "genre": "Stealth / Action",
+            "releaseYear": 2015,
+            "rating": 9.3,
+            "activePlayers": 24000,
+            "concurrentPeak": 91000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/287700/header.jpg"
+        },
+        {
+            "id": "game-081",
+            "title": "Doom Eternal",
+            "genre": "FPS",
+            "releaseYear": 2020,
+            "rating": 9,
+            "activePlayers": 38000,
+            "concurrentPeak": 105000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/782330/header.jpg"
+        },
+        {
+            "id": "game-082",
+            "title": "Wolfenstein II: The New Colossus",
+            "genre": "FPS",
+            "releaseYear": 2017,
+            "rating": 8.6,
+            "activePlayers": 11000,
+            "concurrentPeak": 16000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg"
+        },
+        {
+            "id": "game-083",
+            "title": "Rage 2",
+            "genre": "FPS",
+            "releaseYear": 2019,
+            "rating": 6.8,
+            "activePlayers": 7000,
+            "concurrentPeak": 13000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/548570/header.jpg"
+        },
+        {
+            "id": "game-084",
+            "title": "Borderlands 3",
+            "genre": "Looter Shooter",
+            "releaseYear": 2019,
+            "rating": 8.1,
+            "activePlayers": 54000,
+            "concurrentPeak": 93000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg"
+        },
+        {
+            "id": "game-085",
+            "title": "Tiny Tina's Wonderlands",
+            "genre": "Looter Shooter",
+            "releaseYear": 2022,
+            "rating": 7.8,
+            "activePlayers": 18000,
+            "concurrentPeak": 22000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1286680/header.jpg"
+        },
+        {
+            "id": "game-086",
+            "title": "Metro Exodus",
+            "genre": "FPS",
+            "releaseYear": 2019,
+            "rating": 8.5,
+            "activePlayers": 26000,
+            "concurrentPeak": 41000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg"
+        },
+        {
+            "id": "game-087",
+            "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+            "genre": "FPS / Survival",
+            "releaseYear": 2024,
+            "rating": 8.6,
+            "activePlayers": 125000,
+            "concurrentPeak": 210000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1643320/header.jpg"
+        },
+        {
+            "id": "game-088",
+            "title": "Atomic Heart",
+            "genre": "FPS",
+            "releaseYear": 2023,
+            "rating": 7.5,
+            "activePlayers": 21000,
+            "concurrentPeak": 38000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg"
+        },
+        {
+            "id": "game-089",
+            "title": "Bioshock Infinite",
+            "genre": "FPS",
+            "releaseYear": 2013,
+            "rating": 9.4,
+            "activePlayers": 15000,
+            "concurrentPeak": 37000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg"
+        },
+        {
+            "id": "game-090",
+            "title": "Prey (2017)",
+            "genre": "Sci-Fi Sim",
+            "releaseYear": 2017,
+            "rating": 8.7,
+            "activePlayers": 12000,
+            "concurrentPeak": 24000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/480490/header.jpg"
+        },
+        {
+            "id": "game-091",
+            "title": "Dishonored 2",
+            "genre": "Stealth / Action",
+            "releaseYear": 2016,
+            "rating": 8.8,
+            "activePlayers": 14000,
+            "concurrentPeak": 22000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg"
+        },
+        {
+            "id": "game-092",
+            "title": "Deathloop",
+            "genre": "FPS / Action",
+            "releaseYear": 2021,
+            "rating": 8.8,
+            "activePlayers": 11000,
+            "concurrentPeak": 20000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg"
+        },
+        {
+            "id": "game-093",
+            "title": "Ghostwire: Tokyo",
+            "genre": "Action-Adventure",
+            "releaseYear": 2022,
+            "rating": 7.5,
+            "activePlayers": 13000,
+            "concurrentPeak": 15000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1475810/header.jpg"
+        },
+        {
+            "id": "game-094",
+            "title": "Resident Evil Village",
+            "genre": "Survival Horror",
+            "releaseYear": 2021,
+            "rating": 8.9,
+            "activePlayers": 34000,
+            "concurrentPeak": 106000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg"
+        },
+        {
+            "id": "game-095",
+            "title": "Resident Evil 7: Biohazard",
+            "genre": "Survival Horror",
+            "releaseYear": 2017,
+            "rating": 9,
+            "activePlayers": 22000,
+            "concurrentPeak": 20000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg"
+        },
+        {
+            "id": "game-096",
+            "title": "Resident Evil 2 Remake",
+            "genre": "Survival Horror",
+            "releaseYear": 2019,
+            "rating": 9.2,
+            "activePlayers": 29000,
+            "concurrentPeak": 74000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg"
+        },
+        {
+            "id": "game-097",
+            "title": "Resident Evil 3 Remake",
+            "genre": "Survival Horror",
+            "releaseYear": 2020,
+            "rating": 7.9,
+            "activePlayers": 16000,
+            "concurrentPeak": 60000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg"
+        },
+        {
+            "id": "game-098",
+            "title": "Silent Hill 2 Remake",
+            "genre": "Survival Horror",
+            "releaseYear": 2024,
+            "rating": 8.9,
+            "activePlayers": 62000,
+            "concurrentPeak": 90000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg"
+        },
+        {
+            "id": "game-099",
+            "title": "The Callisto Protocol",
+            "genre": "Survival Horror",
+            "releaseYear": 2022,
+            "rating": 6.9,
+            "activePlayers": 9000,
+            "concurrentPeak": 17000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1544020/header.jpg"
+        },
+        {
+            "id": "game-100",
+            "title": "Dying Light 2 Stay Human",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 7.8,
+            "activePlayers": 43000,
+            "concurrentPeak": 274000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg"
+        },
+        {
+            "id": "game-101",
+            "title": "Days Gone",
+            "genre": "Action-Adventure",
+            "releaseYear": 2019,
+            "rating": 8.3,
+            "activePlayers": 27000,
+            "concurrentPeak": 27000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg"
+        },
+        {
+            "id": "game-102",
+            "title": "State of Decay 2",
+            "genre": "Survival",
+            "releaseYear": 2018,
+            "rating": 7.5,
+            "activePlayers": 21000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/495420/header.jpg"
+        },
+        {
+            "id": "game-103",
+            "title": "Sea of Thieves",
+            "genre": "Action-Adventure",
+            "releaseYear": 2018,
+            "rating": 8.4,
+            "activePlayers": 110000,
+            "concurrentPeak": 66000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1172620/header.jpg"
+        },
+        {
+            "id": "game-104",
+            "title": "Skull and Bones",
+            "genre": "Naval Action",
+            "releaseYear": 2024,
+            "rating": 6,
+            "activePlayers": 12000,
+            "concurrentPeak": 15000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2853730/header.jpg"
+        },
+        {
+            "id": "game-105",
+            "title": "World War Z",
+            "genre": "Co-op Shooter",
+            "releaseYear": 2019,
+            "rating": 7.6,
+            "activePlayers": 19000,
+            "concurrentPeak": 21000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg"
+        },
+        {
+            "id": "game-106",
+            "title": "Left 4 Dead 2",
+            "genre": "Co-op Shooter",
+            "releaseYear": 2009,
+            "rating": 9.5,
+            "activePlayers": 38000,
+            "concurrentPeak": 162000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/550/header.jpg"
+        },
+        {
+            "id": "game-107",
+            "title": "Back 4 Blood",
+            "genre": "Co-op Shooter",
+            "releaseYear": 2021,
+            "rating": 6.8,
+            "activePlayers": 11000,
+            "concurrentPeak": 65000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/924970/header.jpg"
+        },
+        {
+            "id": "game-108",
+            "title": "Warhammer 40,000: Space Marine 2",
+            "genre": "Action Shooter",
+            "releaseYear": 2024,
+            "rating": 8.9,
+            "activePlayers": 210000,
+            "concurrentPeak": 225000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg"
+        },
+        {
+            "id": "game-109",
+            "title": "Warhammer 40,000: Darktide",
+            "genre": "Co-op Action",
+            "releaseYear": 2022,
+            "rating": 7.6,
+            "activePlayers": 24000,
+            "concurrentPeak": 108000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg"
+        },
+        {
+            "id": "game-110",
+            "title": "Vermintide 2",
+            "genre": "Co-op Action",
+            "releaseYear": 2018,
+            "rating": 8.5,
+            "activePlayers": 18000,
+            "concurrentPeak": 104000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg"
+        },
+        {
+            "id": "game-111",
+            "title": "Civilization VI",
+            "genre": "Turn-based Strategy",
+            "releaseYear": 2016,
+            "rating": 8.9,
+            "activePlayers": 85000,
+            "concurrentPeak": 162000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg"
+        },
+        {
+            "id": "game-112",
+            "title": "Age of Empires IV",
+            "genre": "RTS",
+            "releaseYear": 2021,
+            "rating": 8.6,
+            "activePlayers": 29000,
+            "concurrentPeak": 73000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg"
+        },
+        {
+            "id": "game-113",
+            "title": "Total War: Warhammer III",
+            "genre": "RTS / Strategy",
+            "releaseYear": 2022,
+            "rating": 8.2,
+            "activePlayers": 41000,
+            "concurrentPeak": 166000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg"
+        },
+        {
+            "id": "game-114",
+            "title": "Company of Heroes 3",
+            "genre": "RTS",
+            "releaseYear": 2023,
+            "rating": 7.4,
+            "activePlayers": 12000,
+            "concurrentPeak": 36000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1677280/header.jpg"
+        },
+        {
+            "id": "game-115",
+            "title": "StarCraft II",
+            "genre": "RTS",
+            "releaseYear": 2010,
+            "rating": 9.3,
+            "activePlayers": 60000,
+            "concurrentPeak": 120000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/StarCraft_II_-_Box_Art.jpg"
+        },
+        {
+            "id": "game-116",
+            "title": "Anno 1800",
+            "genre": "City Builder",
+            "releaseYear": 2019,
+            "rating": 8.8,
+            "activePlayers": 22000,
+            "concurrentPeak": 25000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/916440/header.jpg"
+        },
+        {
+            "id": "game-117",
+            "title": "Cities: Skylines II",
+            "genre": "City Builder",
+            "releaseYear": 2023,
+            "rating": 6.8,
+            "activePlayers": 19000,
+            "concurrentPeak": 104000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg"
+        },
+        {
+            "id": "game-118",
+            "title": "Microsoft Flight Simulator 2020",
+            "genre": "Simulation",
+            "releaseYear": 2020,
+            "rating": 9.2,
+            "activePlayers": 48000,
+            "concurrentPeak": 61000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg"
+        },
+        {
+            "id": "game-119",
+            "title": "Euro Truck Simulator 2",
+            "genre": "Simulation",
+            "releaseYear": 2012,
+            "rating": 9.5,
+            "activePlayers": 52000,
+            "concurrentPeak": 71000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/227300/header.jpg"
+        },
+        {
+            "id": "game-120",
+            "title": "Farming Simulator 22",
+            "genre": "Simulation",
+            "releaseYear": 2021,
+            "rating": 8.9,
+            "activePlayers": 38000,
+            "concurrentPeak": 105000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1248130/header.jpg"
+        },
+        {
+            "id": "game-121",
+            "title": "The Sims 4",
+            "genre": "Life Simulation",
+            "releaseYear": 2014,
+            "rating": 7.9,
+            "activePlayers": 180000,
+            "concurrentPeak": 96000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg"
+        },
+        {
+            "id": "game-122",
+            "title": "Planet Coaster",
+            "genre": "Management",
+            "releaseYear": 2016,
+            "rating": 8.8,
+            "activePlayers": 11000,
+            "concurrentPeak": 28000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg"
+        },
+        {
+            "id": "game-123",
+            "title": "Planet Zoo",
+            "genre": "Management",
+            "releaseYear": 2019,
+            "rating": 9,
+            "activePlayers": 16000,
+            "concurrentPeak": 25000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg"
+        },
+        {
+            "id": "game-124",
+            "title": "Jurassic World Evolution 2",
+            "genre": "Management",
+            "releaseYear": 2021,
+            "rating": 8.1,
+            "activePlayers": 14000,
+            "concurrentPeak": 22000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg"
+        },
+        {
+            "id": "game-125",
+            "title": "Two Point Campus",
+            "genre": "Management",
+            "releaseYear": 2022,
+            "rating": 8.3,
+            "activePlayers": 8000,
+            "concurrentPeak": 12000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1649080/header.jpg"
+        },
+        {
+            "id": "game-126",
+            "title": "Super Mario Odyssey",
+            "genre": "Platformer",
+            "releaseYear": 2017,
+            "rating": 9.7,
+            "activePlayers": 120000,
+            "concurrentPeak": 400000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/hero"
+        },
+        {
+            "id": "game-127",
+            "title": "Super Mario Wonder",
+            "genre": "Platformer",
+            "releaseYear": 2023,
+            "rating": 9.2,
+            "activePlayers": 140000,
+            "concurrentPeak": 500000,
+            "imageUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6p6t.jpg"
+        },
+        {
+            "id": "game-128",
+            "title": "Metroid Dread",
+            "genre": "Metroidvania",
+            "releaseYear": 2021,
+            "rating": 8.8,
+            "activePlayers": 30000,
+            "concurrentPeak": 80000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/m/metroid-dread-switch/hero"
+        },
+        {
+            "id": "game-129",
+            "title": "Metroid Prime Remastered",
+            "genre": "Action-Adventure",
+            "releaseYear": 2023,
+            "rating": 9.4,
+            "activePlayers": 22000,
+            "concurrentPeak": 50000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/m/metroid-prime-remastered-switch/hero"
+        },
+        {
+            "id": "game-130",
+            "title": "Bayonetta 3",
+            "genre": "Hack and Slash",
+            "releaseYear": 2022,
+            "rating": 8.5,
+            "activePlayers": 15000,
+            "concurrentPeak": 30000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/b/bayonetta-3-switch/hero"
+        },
+        {
+            "id": "game-131",
+            "title": "Astral Chain",
+            "genre": "Hack and Slash",
+            "releaseYear": 2019,
+            "rating": 8.7,
+            "activePlayers": 11000,
+            "concurrentPeak": 20000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/a/astral-chain-switch/hero"
+        },
+        {
+            "id": "game-132",
+            "title": "Fire Emblem Engage",
+            "genre": "Tactical RPG",
+            "releaseYear": 2023,
+            "rating": 8,
+            "activePlayers": 28000,
+            "concurrentPeak": 45000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/f/fire-emblem-engage-switch/hero"
+        },
+        {
+            "id": "game-133",
+            "title": "Xenoblade Chronicles 3",
+            "genre": "JRPG",
+            "releaseYear": 2022,
+            "rating": 8.9,
+            "activePlayers": 25000,
+            "concurrentPeak": 40000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/x/xenoblade-chronicles-3-switch/hero"
+        },
+        {
+            "id": "game-134",
+            "title": "Splatoon 3",
+            "genre": "Third-Person Shooter",
+            "releaseYear": 2022,
+            "rating": 8.3,
+            "activePlayers": 95000,
+            "concurrentPeak": 200000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/s/splatoon-3-switch/hero"
+        },
+        {
+            "id": "game-135",
+            "title": "Pokémon Scarlet and Violet",
+            "genre": "RPG",
+            "releaseYear": 2022,
+            "rating": 7.2,
+            "activePlayers": 210000,
+            "concurrentPeak": 800000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/p/pokemon-scarlet-switch/hero"
+        },
+        {
+            "id": "game-136",
+            "title": "Pokémon Legends: Arceus",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 8.3,
+            "activePlayers": 85000,
+            "concurrentPeak": 350000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/p/pokemon-legends-arceus-switch/hero"
+        },
+        {
+            "id": "game-137",
+            "title": "Kirby and the Forgotten Land",
+            "genre": "Platformer",
+            "releaseYear": 2022,
+            "rating": 8.5,
+            "activePlayers": 34000,
+            "concurrentPeak": 90000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/k/kirby-and-the-forgotten-land-switch/hero"
+        },
+        {
+            "id": "game-138",
+            "title": "Luigi's Mansion 3",
+            "genre": "Action-Adventure",
+            "releaseYear": 2019,
+            "rating": 8.6,
+            "activePlayers": 22000,
+            "concurrentPeak": 60000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/l/luigis-mansion-3-switch/hero"
+        },
+        {
+            "id": "game-139",
+            "title": "Super Smash Bros. Ultimate",
+            "genre": "Fighting",
+            "releaseYear": 2018,
+            "rating": 9.3,
+            "activePlayers": 180000,
+            "concurrentPeak": 500000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-smash-bros-ultimate-switch/hero"
+        },
+        {
+            "id": "game-140",
+            "title": "Mario Kart 8 Deluxe",
+            "genre": "Racing",
+            "releaseYear": 2017,
+            "rating": 9.2,
+            "activePlayers": 250000,
+            "concurrentPeak": 750000,
+            "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/hero"
+        },
+        {
+            "id": "game-141",
+            "title": "Borderlands 2",
+            "genre": "Looter Shooter",
+            "releaseYear": 2012,
+            "rating": 9.2,
+            "activePlayers": 23000,
+            "concurrentPeak": 123000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg"
+        },
+        {
+            "id": "game-142",
+            "title": "Middle-earth: Shadow of War",
+            "genre": "Action RPG",
+            "releaseYear": 2017,
+            "rating": 8.2,
+            "activePlayers": 18000,
+            "concurrentPeak": 68000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/356190/header.jpg"
+        },
+        {
+            "id": "game-143",
+            "title": "Gotham Knights",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 6.7,
+            "activePlayers": 11000,
+            "concurrentPeak": 24000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1496790/header.jpg"
+        },
+        {
+            "id": "game-144",
+            "title": "Suicide Squad: Kill the Justice League",
+            "genre": "Action Shooter",
+            "releaseYear": 2024,
+            "rating": 6.1,
+            "activePlayers": 5000,
+            "concurrentPeak": 13000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/315210/header.jpg"
+        },
+        {
+            "id": "game-145",
+            "title": "Marvel's Avengers",
+            "genre": "Action-Adventure",
+            "releaseYear": 2020,
+            "rating": 6.5,
+            "activePlayers": 4000,
+            "concurrentPeak": 31000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/997070/header.jpg"
+        },
+        {
+            "id": "game-146",
+            "title": "Marvel's Guardians of the Galaxy",
+            "genre": "Action-Adventure",
+            "releaseYear": 2021,
+            "rating": 8.6,
+            "activePlayers": 15000,
+            "concurrentPeak": 10000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+        },
+        {
+            "id": "game-147",
+            "title": "Marvel's Midnight Suns",
+            "genre": "Tactical RPG",
+            "releaseYear": 2022,
+            "rating": 8.2,
+            "activePlayers": 12000,
+            "concurrentPeak": 15000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/368260/header.jpg"
+        },
+        {
+            "id": "game-148",
+            "title": "Batman: Arkham Knight",
+            "genre": "Action-Adventure",
+            "releaseYear": 2015,
+            "rating": 8.9,
+            "activePlayers": 28000,
+            "concurrentPeak": 27000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/208650/header.jpg"
+        },
+        {
+            "id": "game-149",
+            "title": "Injustice 2",
+            "genre": "Fighting",
+            "releaseYear": 2017,
+            "rating": 8.7,
+            "activePlayers": 9000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/627270/header.jpg"
+        },
+        {
+            "id": "game-150",
+            "title": "Dragon Ball Z: Kakarot",
+            "genre": "Action RPG",
+            "releaseYear": 2020,
+            "rating": 7.9,
+            "activePlayers": 21000,
+            "concurrentPeak": 25000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/851850/header.jpg"
+        },
+        {
+            "id": "game-151",
+            "title": "Dragon Ball Xenoverse 2",
+            "genre": "Fighting / RPG",
+            "releaseYear": 2016,
+            "rating": 8,
+            "activePlayers": 23000,
+            "concurrentPeak": 19000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg"
+        },
+        {
+            "id": "game-152",
+            "title": "Dragon Ball FighterZ",
+            "genre": "Fighting",
+            "releaseYear": 2018,
+            "rating": 8.7,
+            "activePlayers": 16000,
+            "concurrentPeak": 44000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg"
+        },
+        {
+            "id": "game-153",
+            "title": "Naruto Shippuden: Ultimate Ninja Storm 4",
+            "genre": "Fighting",
+            "releaseYear": 2016,
+            "rating": 8.4,
+            "activePlayers": 14000,
+            "concurrentPeak": 24000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/349040/header.jpg"
+        },
+        {
+            "id": "game-154",
+            "title": "Demon Slayer: Kimetsu no Yaiba – Hinokami Chronicles",
+            "genre": "Fighting",
+            "releaseYear": 2021,
+            "rating": 7.8,
+            "activePlayers": 9000,
+            "concurrentPeak": 15000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg"
+        },
+        {
+            "id": "game-155",
+            "title": "Tales of Arise",
+            "genre": "JRPG",
+            "releaseYear": 2021,
+            "rating": 8.7,
+            "activePlayers": 18000,
+            "concurrentPeak": 60000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/740130/header.jpg"
+        },
+        {
+            "id": "game-156",
+            "title": "Scarlet Nexus",
+            "genre": "Action RPG",
+            "releaseYear": 2021,
+            "rating": 8,
+            "activePlayers": 11000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/775500/header.jpg"
+        },
+        {
+            "id": "game-157",
+            "title": "Code Vein",
+            "genre": "Action RPG",
+            "releaseYear": 2019,
+            "rating": 7.8,
+            "activePlayers": 14000,
+            "concurrentPeak": 33000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/678960/header.jpg"
+        },
+        {
+            "id": "game-158",
+            "title": "Nier: Automata",
+            "genre": "Action RPG",
+            "releaseYear": 2017,
+            "rating": 9.2,
+            "activePlayers": 28000,
+            "concurrentPeak": 48000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg"
+        },
+        {
+            "id": "game-159",
+            "title": "Nier Replicant ver.1.22474487139...",
+            "genre": "Action RPG",
+            "releaseYear": 2021,
+            "rating": 8.5,
+            "activePlayers": 12000,
+            "concurrentPeak": 28000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1113560/header.jpg"
+        },
+        {
+            "id": "game-160",
+            "title": "Kingdom Hearts III",
+            "genre": "Action RPG",
+            "releaseYear": 2019,
+            "rating": 8,
+            "activePlayers": 16000,
+            "concurrentPeak": 35000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg"
+        },
+        {
+            "id": "game-161",
+            "title": "Octopath Traveler II",
+            "genre": "JRPG",
+            "releaseYear": 2023,
+            "rating": 8.9,
+            "activePlayers": 15000,
+            "concurrentPeak": 17000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg"
+        },
+        {
+            "id": "game-162",
+            "title": "Bravely Default II",
+            "genre": "JRPG",
+            "releaseYear": 2021,
+            "rating": 7.8,
+            "activePlayers": 8000,
+            "concurrentPeak": 11000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1446650/header.jpg"
+        },
+        {
+            "id": "game-163",
+            "title": "Triangle Strategy",
+            "genre": "Tactical RPG",
+            "releaseYear": 2022,
+            "rating": 8.3,
+            "activePlayers": 9000,
+            "concurrentPeak": 12000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1850510/header.jpg"
+        },
+        {
+            "id": "game-164",
+            "title": "Tactics Ogre: Reborn",
+            "genre": "Tactical RPG",
+            "releaseYear": 2022,
+            "rating": 8.6,
+            "activePlayers": 7000,
+            "concurrentPeak": 10000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1451090/header.jpg"
+        },
+        {
+            "id": "game-165",
+            "title": "Crisis Core: Final Fantasy VII Reunion",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 8,
+            "activePlayers": 11000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1608070/header.jpg"
+        },
+        {
+            "id": "game-166",
+            "title": "Stranger of Paradise: Final Fantasy Origin",
+            "genre": "Action RPG",
+            "releaseYear": 2022,
+            "rating": 7.2,
+            "activePlayers": 8000,
+            "concurrentPeak": 12000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1358700/header.jpg"
+        },
+        {
+            "id": "game-167",
+            "title": "Final Fantasy XV",
+            "genre": "Action RPG",
+            "releaseYear": 2016,
+            "rating": 8.1,
+            "activePlayers": 21000,
+            "concurrentPeak": 29000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/637650/header.jpg"
+        },
+        {
+            "id": "game-168",
+            "title": "World of Warcraft: Dragonflight",
+            "genre": "MMORPG",
+            "releaseYear": 2022,
+            "rating": 8.7,
+            "activePlayers": 550000,
+            "concurrentPeak": 1200000,
+            "imageUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ndu.jpg"
+        },
+        {
+            "id": "game-169",
+            "title": "Final Fantasy XIV: Endwalker",
+            "genre": "MMORPG",
+            "releaseYear": 2021,
+            "rating": 9.5,
+            "activePlayers": 410000,
+            "concurrentPeak": 95000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/39210/header.jpg"
+        },
+        {
+            "id": "game-170",
+            "title": "Guild Wars 2: Secrets of the Obscure",
+            "genre": "MMORPG",
+            "releaseYear": 2023,
+            "rating": 8.2,
+            "activePlayers": 120000,
+            "concurrentPeak": 45000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1284210/header.jpg"
+        },
+        {
+            "id": "game-171",
+            "title": "The Elder Scrolls Online",
+            "genre": "MMORPG",
+            "releaseYear": 2014,
+            "rating": 8,
+            "activePlayers": 180000,
+            "concurrentPeak": 49000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/306130/header.jpg"
+        },
+        {
+            "id": "game-172",
+            "title": "Black Desert Online",
+            "genre": "MMORPG",
+            "releaseYear": 2015,
+            "rating": 7.6,
+            "activePlayers": 160000,
+            "concurrentPeak": 33000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg"
+        },
+        {
+            "id": "game-173",
+            "title": "Lost Ark",
+            "genre": "MMORPG / ARPG",
+            "releaseYear": 2022,
+            "rating": 7.5,
+            "activePlayers": 95000,
+            "concurrentPeak": 1325000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg"
+        },
+        {
+            "id": "game-174",
+            "title": "New World",
+            "genre": "MMORPG",
+            "releaseYear": 2021,
+            "rating": 6.8,
+            "activePlayers": 42000,
+            "concurrentPeak": 913000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1063730/header.jpg"
+        },
+        {
+            "id": "game-175",
+            "title": "Star Wars: The Old Republic",
+            "genre": "MMORPG",
+            "releaseYear": 2011,
+            "rating": 8.2,
+            "activePlayers": 35000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1286830/header.jpg"
+        },
+        {
+            "id": "game-176",
+            "title": "Eve Online",
+            "genre": "MMO Sci-Fi",
+            "releaseYear": 2003,
+            "rating": 8.5,
+            "activePlayers": 48000,
+            "concurrentPeak": 35000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/8500/header.jpg"
+        },
+        {
+            "id": "game-177",
+            "title": "Palworld",
+            "genre": "Survival / Crafting",
+            "releaseYear": 2024,
+            "rating": 8.8,
+            "activePlayers": 310000,
+            "concurrentPeak": 2100000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg"
+        },
+        {
+            "id": "game-178",
+            "title": "Enshrouded",
+            "genre": "Survival / RPG",
+            "releaseYear": 2024,
+            "rating": 8.5,
+            "activePlayers": 82000,
+            "concurrentPeak": 160000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1203620/header.jpg"
+        },
+        {
+            "id": "game-179",
+            "title": "Nightingale",
+            "genre": "Survival / Crafting",
+            "releaseYear": 2024,
+            "rating": 6.9,
+            "activePlayers": 14000,
+            "concurrentPeak": 47000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1928980/header.jpg"
+        },
+        {
+            "id": "game-180",
+            "title": "Sons of the Forest",
+            "genre": "Survival Horror",
+            "releaseYear": 2023,
+            "rating": 8.6,
+            "activePlayers": 58000,
+            "concurrentPeak": 414000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg"
+        },
+        {
+            "id": "game-181",
+            "title": "Rust",
+            "genre": "Survival",
+            "releaseYear": 2018,
+            "rating": 8.4,
+            "activePlayers": 140000,
+            "concurrentPeak": 244000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg"
+        },
+        {
+            "id": "game-182",
+            "title": "ARK: Survival Ascended",
+            "genre": "Survival",
+            "releaseYear": 2023,
+            "rating": 7.1,
+            "activePlayers": 45000,
+            "concurrentPeak": 98000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg"
+        },
+        {
+            "id": "game-183",
+            "title": "Conan Exiles",
+            "genre": "Survival",
+            "releaseYear": 2018,
+            "rating": 7.7,
+            "activePlayers": 22000,
+            "concurrentPeak": 53000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg"
+        },
+        {
+            "id": "game-184",
+            "title": "7 Days to Die",
+            "genre": "Survival Horror",
+            "releaseYear": 2024,
+            "rating": 8.3,
+            "activePlayers": 51000,
+            "concurrentPeak": 125000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg"
+        },
+        {
+            "id": "game-185",
+            "title": "No Man's Sky",
+            "genre": "Sci-Fi Survival",
+            "releaseYear": 2016,
+            "rating": 8.9,
+            "activePlayers": 64000,
+            "concurrentPeak": 212000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg"
+        },
+        {
+            "id": "game-186",
+            "title": "Astroneer",
+            "genre": "Sci-Fi Sandbox",
+            "releaseYear": 2019,
+            "rating": 8.8,
+            "activePlayers": 18000,
+            "concurrentPeak": 17000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg"
+        },
+        {
+            "id": "game-187",
+            "title": "Subnautica: Below Zero",
+            "genre": "Survival / Exploration",
+            "releaseYear": 2021,
+            "rating": 8.2,
+            "activePlayers": 15000,
+            "concurrentPeak": 19000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg"
+        },
+        {
+            "id": "game-188",
+            "title": "Grounded",
+            "genre": "Co-op Survival",
+            "releaseYear": 2022,
+            "rating": 8.7,
+            "activePlayers": 38000,
+            "concurrentPeak": 32000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg"
+        },
+        {
+            "id": "game-189",
+            "title": "Raft",
+            "genre": "Co-op Survival",
+            "releaseYear": 2022,
+            "rating": 8.9,
+            "activePlayers": 24000,
+            "concurrentPeak": 101000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg"
+        },
+        {
+            "id": "game-190",
+            "title": "Sea of Stars",
+            "genre": "Turn-based RPG",
+            "releaseYear": 2023,
+            "rating": 9,
+            "activePlayers": 19000,
+            "concurrentPeak": 12000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1244090/header.jpg"
+        },
+        {
+            "id": "game-191",
+            "title": "Chained Echoes",
+            "genre": "Turn-based RPG",
+            "releaseYear": 2022,
+            "rating": 9.1,
+            "activePlayers": 8000,
+            "concurrentPeak": 10000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg"
+        },
+        {
+            "id": "game-192",
+            "title": "Eiyuden Chronicle: Hundred Heroes",
+            "genre": "JRPG",
+            "releaseYear": 2024,
+            "rating": 7.9,
+            "activePlayers": 14000,
+            "concurrentPeak": 13000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1658280/header.jpg"
+        },
+        {
+            "id": "game-193",
+            "title": "Disgaea 7: Vows of the Virtueless",
+            "genre": "Tactical RPG",
+            "releaseYear": 2023,
+            "rating": 8.1,
+            "activePlayers": 5000,
+            "concurrentPeak": 8000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2250600/header.jpg"
+        },
+        {
+            "id": "game-194",
+            "title": "Valkyria Chronicles 4",
+            "genre": "Tactical RPG",
+            "releaseYear": 2018,
+            "rating": 8.4,
+            "activePlayers": 6000,
+            "concurrentPeak": 9000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/790820/header.jpg"
+        },
+        {
+            "id": "game-195",
+            "title": "Judgment",
+            "genre": "Action-Adventure",
+            "releaseYear": 2018,
+            "rating": 8.7,
+            "activePlayers": 12000,
+            "concurrentPeak": 15000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2058180/header.jpg"
+        },
+        {
+            "id": "game-196",
+            "title": "Lost Judgment",
+            "genre": "Action-Adventure",
+            "releaseYear": 2021,
+            "rating": 8.8,
+            "activePlayers": 14000,
+            "concurrentPeak": 18000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2058190/header.jpg"
+        },
+        {
+            "id": "game-197",
+            "title": "Shin Megami Tensei V: Vengeance",
+            "genre": "JRPG",
+            "releaseYear": 2024,
+            "rating": 8.8,
+            "activePlayers": 22000,
+            "concurrentPeak": 21000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1875830/header.jpg"
+        },
+        {
+            "id": "game-198",
+            "title": "Soul Hackers 2",
+            "genre": "JRPG",
+            "releaseYear": 2022,
+            "rating": 7,
+            "activePlayers": 4000,
+            "concurrentPeak": 7000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1777620/header.jpg"
+        },
+        {
+            "id": "game-199",
+            "title": "Granblue Fantasy: Relink",
+            "genre": "Action RPG",
+            "releaseYear": 2024,
+            "rating": 8.8,
+            "activePlayers": 85000,
+            "concurrentPeak": 114000,
+            "imageUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg"
+        },
+        {
+            "id": "game-200",
+            "title": "Stellar Blade",
+            "genre": "Action RPG",
+            "releaseYear": 2024,
+            "rating": 8.9,
+            "activePlayers": 140000,
+            "concurrentPeak": 280000,
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/63/Stellar_Blade_Pre_Order_Box.png"
+        }
+    ]
+}
